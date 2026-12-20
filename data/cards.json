@@ -7,8 +7,8 @@
     "network": "Visa",
     "tier": null,
     "min_salary_aed": 5000,
-    "annual_fee_aed": 0,
-    "is_free_for_life": true,
+    "annual_fee_aed": 1575,
+    "is_free_for_life": false,
     "annual_fee_waiver_condition": null,
     "monthly_interest_rate_percent": 3.69,
     "fx_fee_percent": 1.99,
@@ -42,8 +42,7 @@
     },
     "source_urls": [
       "https://kredit.ae/credit-cards/enbd-noon-one-credit-card/details",
-      "https://cdn.emiratesnbd.com/enbd/files/pdf/kfs_credit_cards_horizontal_em_new.pdf",
-      "https://creditcardfinder.ae/credit-card/emirates-nbd-noon-one-visa-credit-card/"
+      "https://cdn.emiratesnbd.com/enbd/files/pdf/kfs_credit_cards_horizontal_em_new.pdf"
     ],
     "first_year_free": true,
     "min_monthly_spend_aed": null,
@@ -52,7 +51,7 @@
     "ecosystem_tags": [
       "noon"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "enbd-dnata-platinum-credit-card",
@@ -62,12 +61,12 @@
     "network": "Visa",
     "tier": "Platinum",
     "min_salary_aed": 5000,
-    "annual_fee_aed": 525,
+    "annual_fee_aed": 1575,
     "is_free_for_life": false,
     "annual_fee_waiver_condition": null,
     "monthly_interest_rate_percent": 3.69,
     "fx_fee_percent": 1.99,
-    "welcome_bonus": "Up to 1,000 dnata Points — 500 on joining fee; 500 on eligible spend; Earn 500 dnata Points on payment of the joining fee and another 500 after AED 10,000 retail spend within the first three billing statements",
+    "welcome_bonus": "Up to 150,000 Points — 500 on joining fee; 500 on eligible spend; Earn 500 dnata Points on payment of the joining fee and another 500 after AED 10,000 retail spend within the first three billing statements",
     "reward_type": [
       "Points"
     ],
@@ -102,7 +101,7 @@
     "ecosystem_tags": [
       "airport_lounge"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "enbd-skywards-signature-credit-card",
@@ -112,14 +111,15 @@
     "network": "Visa",
     "tier": "Signature",
     "min_salary_aed": 12000,
-    "annual_fee_aed": 735,
+    "annual_fee_aed": 1575,
     "is_free_for_life": false,
     "annual_fee_waiver_condition": null,
     "monthly_interest_rate_percent": 3.69,
     "fx_fee_percent": 1.99,
-    "welcome_bonus": "Up to 40,000 Bonus Skywards Miles — Up to 40,000 bonus Skywards Miles when you meet the joining and spend conditions; Earn 15,000 miles on joining-fee payment, 15,000 on USD 10,000 spend within the first three statements, and 10,000 on USD 3,750 Emirates spend within the first twelve statements",
+    "welcome_bonus": "Up to 150,000 Points — Up to 40,000 bonus Skywards Miles when you meet the joining and spend conditions; Earn 15,000 miles on joining-fee payment, 15,000 on USD 10,000 spend within the first three statements, and 10,000 on USD 3,750 Emirates spend within the first twelve statements",
     "reward_type": [
-      "AirMiles"
+      "AirMiles",
+      "Points"
     ],
     "key_benefits": [
       "Airport Lounge Access: 8 visits a year via Visa Airport Companion.",
@@ -162,7 +162,7 @@
       "valet",
       "golf"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "enbd-duo-credit-card",
@@ -172,12 +172,12 @@
     "network": "Visa",
     "tier": null,
     "min_salary_aed": 12000,
-    "annual_fee_aed": 840,
+    "annual_fee_aed": 1575,
     "is_free_for_life": false,
     "annual_fee_waiver_condition": null,
     "monthly_interest_rate_percent": 3.69,
     "fx_fee_percent": 1.99,
-    "welcome_bonus": "Up to 25,000 UPoints",
+    "welcome_bonus": "Up to 150,000 Points",
     "reward_type": [
       "Cashback",
       "Points"
@@ -217,7 +217,7 @@
       "cinema_bogo",
       "airport_lounge"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "enbd-u-by-emaar-infinite-credit-card",
@@ -232,7 +232,7 @@
     "annual_fee_waiver_condition": null,
     "monthly_interest_rate_percent": 3.25,
     "fx_fee_percent": 1.99,
-    "welcome_bonus": "Up to 25,000 UPoints — 15,000 UPoints after card activation and payment of the joining fee, plus 10,000 after USD 10,000 eligible retail spend in the first three billing statements",
+    "welcome_bonus": "Up to 150,000 Points — 15,000 UPoints after card activation and payment of the joining fee, plus 10,000 after USD 10,000 eligible retail spend in the first three billing statements",
     "reward_type": [
       "Points",
       "Retail_Cobrand"
@@ -278,22 +278,22 @@
       "valet",
       "golf"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "enbd-u-by-emaar-family-credit-card",
     "card_name": "ENBD U By Emaar Family Credit Card",
     "bank_name": "ENBD",
     "is_islamic": false,
-    "network": null,
+    "network": "Visa",
     "tier": null,
     "min_salary_aed": 5000,
-    "annual_fee_aed": 0,
-    "is_free_for_life": true,
-    "annual_fee_waiver_condition": null,
+    "annual_fee_aed": 1575,
+    "is_free_for_life": false,
+    "annual_fee_waiver_condition": "Both the joining fee and the annual fee are listed as AED 0, so there's no waiver condition to track — it's free to hold every year",
     "monthly_interest_rate_percent": 3.69,
     "fx_fee_percent": 1.99,
-    "welcome_bonus": "Up to 25,000 UPoints",
+    "welcome_bonus": "Up to 150,000 Points",
     "reward_type": [
       "Points",
       "Retail_Cobrand"
@@ -330,7 +330,7 @@
     "ecosystem_tags": [
       "cinema_bogo"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "enbd-skywards-infinite-credit-card",
@@ -340,14 +340,15 @@
     "network": "Visa",
     "tier": "Infinite",
     "min_salary_aed": 30000,
-    "annual_fee_aed": 1575,
+    "annual_fee_aed": 735,
     "is_free_for_life": false,
     "annual_fee_waiver_condition": null,
     "monthly_interest_rate_percent": 3.25,
     "fx_fee_percent": 1.99,
-    "welcome_bonus": "Up to 150,000 Bonus Skywards Miles — 50,000 on joining, up to 100,000 more on spend milestones; For digital applications: earn 50,000 Skywards Miles on joining-fee payment, 75,000 on USD 25,000 spend in the first 3 statements, and 25,000 on USD 3,500 Emirates spend within 12 months",
+    "welcome_bonus": "Up to 150,000 Points — 50,000 on joining, up to 100,000 more on spend milestones; For digital applications: earn 50,000 Skywards Miles on joining-fee payment, 75,000 on USD 25,000 spend in the first 3 statements, and 25,000 on USD 3,500 Emirates spend within 12 months",
     "reward_type": [
-      "AirMiles"
+      "AirMiles",
+      "Points"
     ],
     "key_benefits": [
       "Emirates Skywards Silver Membership: Complimentary: 25% bonus miles, Business Class lounge and check-in.",
@@ -395,7 +396,7 @@
       "to": "#7A5C2E",
       "ink": "light"
     },
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "fab-gems-world-credit-card",
@@ -409,7 +410,7 @@
     "is_free_for_life": false,
     "annual_fee_waiver_condition": null,
     "monthly_interest_rate_percent": 3.99,
-    "fx_fee_percent": 2.61,
+    "fx_fee_percent": 2.74,
     "welcome_bonus": null,
     "reward_type": [
       "Points"
@@ -445,10 +446,9 @@
     "apply_url": null,
     "ecosystem_tags": [
       "noon",
-      "careem",
       "airport_lounge"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "fab-share-platinum-credit-card",
@@ -458,11 +458,11 @@
     "network": null,
     "tier": "Platinum",
     "min_salary_aed": 5000,
-    "annual_fee_aed": 0,
-    "is_free_for_life": true,
+    "annual_fee_aed": 525,
+    "is_free_for_life": false,
     "annual_fee_waiver_condition": null,
     "monthly_interest_rate_percent": 3.99,
-    "fx_fee_percent": 2.61,
+    "fx_fee_percent": 2.74,
     "welcome_bonus": null,
     "reward_type": [
       "Points",
@@ -499,7 +499,7 @@
       "maf_share",
       "noon"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "fab-share-signature-credit-card",
@@ -513,7 +513,7 @@
     "is_free_for_life": false,
     "annual_fee_waiver_condition": null,
     "monthly_interest_rate_percent": 3.99,
-    "fx_fee_percent": 2.61,
+    "fx_fee_percent": 2.74,
     "welcome_bonus": "5,000 SHARE Points",
     "reward_type": [
       "Points",
@@ -551,7 +551,7 @@
       "maf_share",
       "noon"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "fab-share-infinite-credit-card",
@@ -565,7 +565,7 @@
     "is_free_for_life": false,
     "annual_fee_waiver_condition": null,
     "monthly_interest_rate_percent": 3.99,
-    "fx_fee_percent": 2.61,
+    "fx_fee_percent": 2.74,
     "welcome_bonus": "10,000 SHARE Points",
     "reward_type": [
       "Points",
@@ -605,7 +605,7 @@
       "noon",
       "airport_lounge"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "mashreq-noon-credit-card",
@@ -615,8 +615,8 @@
     "network": "Visa",
     "tier": null,
     "min_salary_aed": 5000,
-    "annual_fee_aed": 0,
-    "is_free_for_life": true,
+    "annual_fee_aed": 314,
+    "is_free_for_life": false,
     "annual_fee_waiver_condition": null,
     "monthly_interest_rate_percent": 3.85,
     "fx_fee_percent": 2.89,
@@ -628,7 +628,7 @@
       "Unlimited noon Express Delivery: Unlimited free next-day delivery on eligible noon Express orders across the UAE.",
       "Instant Digital Card: Get a digital card for online purchases after approval.",
       "50% off at Cinépolis Cinemas: 50% off up to 8 Deluxe-Plus tickets per month through 31 December 2026.",
-      "Limited time · valid till: 31 Dec 2026",
+      "Save 50% on up to 8 Deluxe-Plus tickets per calendar month at Cinépolis Oasis Mall, Sharjah. Pay directly with the card; Apple Pay",
       "Easy Payment Plan: Convert eligible purchases into monthly instalments."
     ],
     "lifestyle_perks": {
@@ -650,8 +650,7 @@
     },
     "source_urls": [
       "https://kredit.ae/credit-cards/mashreq-noon-credit-card/details",
-      "https://www.mashreq.com/-/jssmedia/pdfs/neo/cards/KFS-TnC/Mashreq-Cards-KFS-new-en-ar.ashx",
-      "https://creditcardfinder.ae/credit-card/mashreq-noon-credit-card/"
+      "https://www.mashreq.com/-/jssmedia/pdfs/neo/cards/KFS-TnC/Mashreq-Cards-KFS-new-en-ar.ashx"
     ],
     "first_year_free": true,
     "min_monthly_spend_aed": null,
@@ -660,7 +659,7 @@
     "ecosystem_tags": [
       "noon"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "emirates-islamic-skywards-signature-credit-card",
@@ -670,23 +669,23 @@
     "network": "Visa",
     "tier": "Signature",
     "min_salary_aed": 12000,
-    "annual_fee_aed": 735,
+    "annual_fee_aed": 2625,
     "is_free_for_life": false,
     "annual_fee_waiver_condition": null,
     "monthly_interest_rate_percent": 3.69,
     "fx_fee_percent": 2.54,
-    "welcome_bonus": "30,000 Etihad Guest Miles",
+    "welcome_bonus": "up to AED 500 on qualifying spend in 60 days",
     "reward_type": [
       "AirMiles"
     ],
     "key_benefits": [
-      "Airport lounge access: Unlimited complimentary access to 1,200+ lounges, with a guest.",
+      "Airport lounge access: Unlimited complimentary access to 1,200+ lounges for the primary cardholder.",
       "Complimentary golf: 2 complimentary rounds monthly at participating UAE clubs.",
       "Valet parking: 1 complimentary valet service monthly.",
       "Airport Meet & Greet: 2 complimentary Marhaba Bronze services yearly."
     ],
     "lifestyle_perks": {
-      "lounge_access": "Unlimited complimentary access to 1,200+ lounges, with a guest.",
+      "lounge_access": "Unlimited complimentary access to 1,200+ lounges for the primary cardholder.",
       "cinema_offers": "2/month",
       "golf_access": true,
       "valet_parking": true,
@@ -712,13 +711,13 @@
     "apply_url": null,
     "ecosystem_tags": [
       "skywards",
+      "etihad_guest",
       "noon",
-      "careem",
       "airport_lounge",
       "valet",
       "golf"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "emirates-islamic-skywards-infinite-credit-card",
@@ -727,13 +726,13 @@
     "is_islamic": true,
     "network": "Visa",
     "tier": "Infinite",
-    "min_salary_aed": 12000,
+    "min_salary_aed": 5000,
     "annual_fee_aed": 2100,
     "is_free_for_life": false,
     "annual_fee_waiver_condition": null,
     "monthly_interest_rate_percent": 3.69,
     "fx_fee_percent": 2.54,
-    "welcome_bonus": "30,000 Etihad Guest Miles",
+    "welcome_bonus": "up to AED 500 on qualifying spend in 60 days",
     "reward_type": [
       "AirMiles"
     ],
@@ -771,14 +770,14 @@
     "apply_url": null,
     "ecosystem_tags": [
       "skywards",
+      "etihad_guest",
       "noon",
-      "careem",
       "cinema_bogo",
       "airport_lounge",
       "valet",
       "golf"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "emirates-islamic-switch-cashback-credit-card",
@@ -788,15 +787,14 @@
     "network": "Visa",
     "tier": null,
     "min_salary_aed": 5000,
-    "annual_fee_aed": 314,
+    "annual_fee_aed": 368,
     "is_free_for_life": false,
-    "annual_fee_waiver_condition": "First Year Free",
+    "annual_fee_waiver_condition": "No joining fee",
     "monthly_interest_rate_percent": 3.69,
     "fx_fee_percent": 2.54,
-    "welcome_bonus": "30,000 Etihad Guest Miles — First Year Free; No annual fee for the first year; Annual fee of AED 313.95 waived for the first year. Subsequently waived with AED 30,000 annual spend; Apply by 31 December 2026 and spend AED 15,000 within 60 days; The issuer's current Switch Cashback campaign offers AED 500 in cashback points after AED 15,000 retail spend within 60 days of approval",
+    "welcome_bonus": "up to AED 500 on qualifying spend in 60 days — No joining fee. From year two, the AED 313.95 annual fee is waived with AED 30,000 annual spend; Apply by 31 December 2026 and spend AED 15,000 within 60 days; The issuer's current Switch Cashback campaign offers AED 500 in cashback points after AED 15,000 retail spend within 60 days of approval",
     "reward_type": [
       "Cashback",
-      "AirMiles",
       "Points"
     ],
     "key_benefits": [
@@ -832,14 +830,13 @@
     "early_cancellation_fee_aed": null,
     "apply_url": null,
     "ecosystem_tags": [
+      "etihad_guest",
       "noon",
-      "careem",
-      "cinema_bogo",
       "airport_lounge",
       "valet",
       "golf"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "cbd-visa-infinite-credit-card",
@@ -849,12 +846,12 @@
     "network": "Visa",
     "tier": "Infinite",
     "min_salary_aed": 15000,
-    "annual_fee_aed": 788,
+    "annual_fee_aed": 1050,
     "is_free_for_life": false,
-    "annual_fee_waiver_condition": "First year free",
+    "annual_fee_waiver_condition": "No joining fee",
     "monthly_interest_rate_percent": 3.85,
     "fx_fee_percent": null,
-    "welcome_bonus": "AED 1,200 Expedia.ae Voucher — First year free; No annual fee in the first year; The annual fee is waived in the first year, and reversed in later years when prior-12-month retail spend reaches AED 100,000; Apply by 31 Dec 2026; make 10 wallet purchases and meet your income-tier spend target within 60 days; New CBD card customers get AED 750 after AED 15,000 wallet spend (AED 15,000–29,999 income) or AED 1,000 after AED 20,000 (AED 30,000+ income). Approval by 10 Jan 2027; excluded from our estimate. Other terms apply",
+    "welcome_bonus": "AED 1,200 Expedia.ae Voucher — No joining fee. From year two, the annual fee is reversed when prior-12-month retail spend reaches AED 100,000; Apply by 31 Dec 2026; make 10 wallet purchases and meet your income-tier spend target within 60 days; New CBD card customers get AED 750 after AED 15,000 wallet spend (AED 15,000–29,999 income) or AED 1,000 after AED 20,000 (AED 30,000+ income). Approval by 10 Jan 2027; excluded from our estimate. Other terms apply",
     "reward_type": [
       "Points"
     ],
@@ -865,7 +862,7 @@
       "Valtrans valet parking: Three visits a month with AED 10,000 monthly spend."
     ],
     "lifestyle_perks": {
-      "lounge_access": "Complimentary access to selected airport lounges.",
+      "lounge_access": "1/month",
       "cinema_offers": "50% off up to six VOX tickets a month.",
       "golf_access": true,
       "valet_parking": true,
@@ -885,8 +882,7 @@
     },
     "source_urls": [
       "https://kredit.ae/credit-cards/cbd-visa-infinite-credit-card/details",
-      "https://www.cbd.ae/docs/default-source/document/cards/cbd-kfs-conventional_visa-infinite-cc.pdf",
-      "https://creditcardfinder.ae/credit-card/cbd-visa-infinite-credit-card/"
+      "https://www.cbd.ae/docs/default-source/document/cards/cbd-kfs-conventional_visa-infinite-cc.pdf"
     ],
     "first_year_free": true,
     "min_monthly_spend_aed": null,
@@ -898,7 +894,7 @@
       "valet",
       "golf"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "cbd-super-saver-credit-card",
@@ -910,10 +906,10 @@
     "min_salary_aed": 5000,
     "annual_fee_aed": 420,
     "is_free_for_life": false,
-    "annual_fee_waiver_condition": "No Annual Fee for the first year",
+    "annual_fee_waiver_condition": "No joining fee",
     "monthly_interest_rate_percent": 3.85,
     "fx_fee_percent": 3.5,
-    "welcome_bonus": "AED 300–600 welcome cashback — No Annual Fee for the first year; The first year is free; the recurring annual fee is AED 420 thereafter; Apply by 31 Dec 2026; make 10 wallet purchases and meet your income-tier spend target within 60 days; New CBD card customers get AED 300 after AED 6,000 wallet spend (AED 8,000–9,999 income), AED 500 after AED 10,000 (AED 10,000–19,999 income), or AED 600 after AED 12,000 (AED 20,000+ income). Approval by 10 Jan 2027; excluded from our estimate",
+    "welcome_bonus": "AED 300–600 welcome cashback — Apply by 31 Dec 2026; make 10 wallet purchases and meet your income-tier spend target within 60 days; New CBD card customers get AED 300 after AED 6,000 wallet spend (AED 8,000–9,999 income), AED 500 after AED 10,000 (AED 10,000–19,999 income), or AED 600 after AED 12,000 (AED 20,000+ income). Approval by 10 Jan 2027; excluded from our estimate",
     "reward_type": [
       "Cashback"
     ],
@@ -940,8 +936,7 @@
     },
     "source_urls": [
       "https://kredit.ae/credit-cards/cbd-super-saver-credit-card/details",
-      "https://www.cbd.ae/docs/default-source/revamp-doc/credit-cards/kfs-sa_conventional_credit-card_en-ar.pdf?sfvrsn=7d852a6b_3",
-      "https://creditcardfinder.ae/credit-card/cbd-super-saver-credit-card/"
+      "https://www.cbd.ae/docs/default-source/revamp-doc/credit-cards/kfs-sa_conventional_credit-card_en-ar.pdf?sfvrsn=7d852a6b_3"
     ],
     "first_year_free": null,
     "min_monthly_spend_aed": 3000,
@@ -951,7 +946,7 @@
       "noon",
       "airport_lounge"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "adcb-365-cashback-credit-card",
@@ -961,12 +956,12 @@
     "network": null,
     "tier": null,
     "min_salary_aed": 5000,
-    "annual_fee_aed": 383,
-    "is_free_for_life": false,
+    "annual_fee_aed": 0,
+    "is_free_for_life": true,
     "annual_fee_waiver_condition": "No Annual Fee",
     "monthly_interest_rate_percent": 3.69,
     "fx_fee_percent": null,
-    "welcome_bonus": "AED 1,000 equivalent — AED 365 welcome bonus on spending AED 5,000 in the first 45 days; Bonus is credited within 90 days of card issuance after the spending requirement is met; for the first year",
+    "welcome_bonus": "up to AED 1,200 — AED 365 welcome bonus on spending AED 5,000 in the first 45 days; Bonus is credited within 90 days of card issuance after the spending requirement is met",
     "reward_type": [
       "Cashback"
     ],
@@ -995,10 +990,9 @@
     },
     "source_urls": [
       "https://kredit.ae/credit-cards/adcb-365-cashback-credit-card/details",
-      "https://www.adcb.com/en/multimedia/kfs/credit-cards-kfs.pdf",
-      "https://creditcardfinder.ae/credit-card/adcb-365-cashback-credit-card/"
+      "https://www.adcb.com/en/multimedia/kfs/credit-cards-kfs.pdf"
     ],
-    "first_year_free": null,
+    "first_year_free": true,
     "min_monthly_spend_aed": null,
     "early_cancellation_fee_aed": null,
     "apply_url": null,
@@ -1010,7 +1004,7 @@
       "to": "#B91C1C",
       "ink": "light"
     },
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "enbd-darna-visa-signature-credit-card",
@@ -1020,7 +1014,7 @@
     "network": "Visa",
     "tier": "Signature",
     "min_salary_aed": 12000,
-    "annual_fee_aed": 315,
+    "annual_fee_aed": 1575,
     "is_free_for_life": false,
     "annual_fee_waiver_condition": null,
     "monthly_interest_rate_percent": 3.69,
@@ -1056,8 +1050,7 @@
     },
     "source_urls": [
       "https://kredit.ae/credit-cards/enbd-darna-visa-signature-credit-card/details",
-      "https://cdn.emiratesnbd.com/enbd/files/pdf/kfs_credit_cards_horizontal_em_new.pdf",
-      "https://creditcardfinder.ae/credit-card/emirates-nbd-darna-visa-signature-credit-card/"
+      "https://cdn.emiratesnbd.com/enbd/files/pdf/kfs_credit_cards_horizontal_em_new.pdf"
     ],
     "first_year_free": null,
     "min_monthly_spend_aed": null,
@@ -1067,7 +1060,7 @@
       "aldar_darna",
       "airport_lounge"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "enbd-share-signature-credit-card",
@@ -1077,8 +1070,8 @@
     "network": "Visa",
     "tier": "Signature",
     "min_salary_aed": 12000,
-    "annual_fee_aed": 0,
-    "is_free_for_life": true,
+    "annual_fee_aed": 1575,
+    "is_free_for_life": false,
     "annual_fee_waiver_condition": null,
     "monthly_interest_rate_percent": 3.69,
     "fx_fee_percent": 1.99,
@@ -1113,8 +1106,7 @@
     },
     "source_urls": [
       "https://kredit.ae/credit-cards/enbd-share-signature-credit-card/details",
-      "https://cdn.emiratesnbd.com/enbd/files/pdf/kfs_credit_cards_horizontal_em_new.pdf",
-      "https://creditcardfinder.ae/credit-card/emirates-nbd-share-visa-signature-credit-card/"
+      "https://cdn.emiratesnbd.com/enbd/files/pdf/kfs_credit_cards_horizontal_em_new.pdf"
     ],
     "first_year_free": true,
     "min_monthly_spend_aed": null,
@@ -1124,7 +1116,7 @@
       "maf_share",
       "airport_lounge"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "enbd-share-infinite-credit-card",
@@ -1170,8 +1162,7 @@
     },
     "source_urls": [
       "https://kredit.ae/credit-cards/enbd-share-infinite-credit-card/details",
-      "https://cdn.emiratesnbd.com/enbd/files/pdf/kfs_credit_cards_horizontal_em_new.pdf",
-      "https://creditcardfinder.ae/credit-card/emirates-nbd-share-visa-infinite-credit-card/"
+      "https://cdn.emiratesnbd.com/enbd/files/pdf/kfs_credit_cards_horizontal_em_new.pdf"
     ],
     "first_year_free": null,
     "min_monthly_spend_aed": null,
@@ -1182,24 +1173,25 @@
       "airport_lounge",
       "golf"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "enbd-voyager-world-credit-card",
     "card_name": "ENBD Voyager World Credit Card",
     "bank_name": "ENBD",
     "is_islamic": false,
-    "network": "Mastercard",
+    "network": "Visa",
     "tier": "World",
     "min_salary_aed": 12000,
-    "annual_fee_aed": 0,
-    "is_free_for_life": true,
+    "annual_fee_aed": 1575,
+    "is_free_for_life": false,
     "annual_fee_waiver_condition": null,
     "monthly_interest_rate_percent": 3.69,
     "fx_fee_percent": 1.99,
-    "welcome_bonus": "75,000 Voyager Miles — Earn 75,000 Voyager Miles after AED 35,000 spend; Spend AED 35,000 within 3 months of issuance to earn the welcome offer. Offered in the first year only",
+    "welcome_bonus": "Up to 150,000 Points — Earn 75,000 Voyager Miles after AED 35,000 spend; Spend AED 35,000 within 3 months of issuance to earn the welcome offer. Offered in the first year only",
     "reward_type": [
-      "AirMiles"
+      "AirMiles",
+      "Points"
     ],
     "key_benefits": [
       "Airport lounge access: 8 visits a year via Mastercard Travel Pass.",
@@ -1229,8 +1221,7 @@
     },
     "source_urls": [
       "https://kredit.ae/credit-cards/enbd-voyager-world-credit-card/details",
-      "https://cdn.emiratesnbd.com/enbd/files/pdf/kfs_credit_cards_horizontal_em_new.pdf",
-      "https://creditcardfinder.ae/credit-card/emirates-nbd-voyager-world-credit-card/"
+      "https://cdn.emiratesnbd.com/enbd/files/pdf/kfs_credit_cards_horizontal_em_new.pdf"
     ],
     "first_year_free": true,
     "min_monthly_spend_aed": null,
@@ -1242,7 +1233,7 @@
       "valet",
       "golf"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "enbd-darna-infinite-privilege-credit-card",
@@ -1252,7 +1243,7 @@
     "network": "Visa",
     "tier": "Infinite",
     "min_salary_aed": 50000,
-    "annual_fee_aed": 2625,
+    "annual_fee_aed": 1575,
     "is_free_for_life": false,
     "annual_fee_waiver_condition": null,
     "monthly_interest_rate_percent": 3.25,
@@ -1298,7 +1289,7 @@
       "aldar_darna",
       "airport_lounge"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "rakbank-rakislamic-platinum-credit-card",
@@ -1309,14 +1300,13 @@
     "tier": "Platinum",
     "min_salary_aed": 5000,
     "annual_fee_aed": 0,
-    "is_free_for_life": true,
+    "is_free_for_life": false,
     "annual_fee_waiver_condition": null,
     "monthly_interest_rate_percent": 3.45,
     "fx_fee_percent": null,
-    "welcome_bonus": null,
+    "welcome_bonus": "AED 300 Welcome Bonus — on AED 3,000 minimum spend; Apply in the Rakbank app by 31 December 2026 as a new customer or one with no Rakbank Islamic product and meet the promotion's AED 3,000 minimum spend for AED 300, paid after the promotion ends. Self-employed customers and staff are excluded",
     "reward_type": [
-      "Cashback",
-      "AirMiles"
+      "Points"
     ],
     "key_benefits": [
       "Travel Takaful: Complimentary travel Takaful.",
@@ -1349,7 +1339,7 @@
     "ecosystem_tags": [
       "noon"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "mashreq-aura-credit-card",
@@ -1359,8 +1349,8 @@
     "network": null,
     "tier": null,
     "min_salary_aed": 5000,
-    "annual_fee_aed": 0,
-    "is_free_for_life": true,
+    "annual_fee_aed": 525,
+    "is_free_for_life": false,
     "annual_fee_waiver_condition": null,
     "monthly_interest_rate_percent": null,
     "fx_fee_percent": 2.89,
@@ -1404,7 +1394,7 @@
       "noon",
       "airport_lounge"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "mashreq-aura-world-credit-card",
@@ -1459,7 +1449,7 @@
       "noon",
       "airport_lounge"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "mashreq-aura-world-elite-credit-card",
@@ -1514,26 +1504,24 @@
       "noon",
       "airport_lounge"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "liv-cashback-plus-credit-card",
     "card_name": "Liv Cashback+ Credit Card",
     "bank_name": "ENBD",
     "is_islamic": false,
-    "network": null,
+    "network": "Visa",
     "tier": null,
     "min_salary_aed": 15000,
     "annual_fee_aed": 735,
     "is_free_for_life": false,
-    "annual_fee_waiver_condition": null,
+    "annual_fee_waiver_condition": "For Liv Max subscribers, the first-year AED 735 charge is reversed within two weeks of approval; later annual fees still apply",
     "monthly_interest_rate_percent": 3.25,
     "fx_fee_percent": 1.99,
-    "welcome_bonus": "AED 1,000 equivalent",
+    "welcome_bonus": "AED 1,000 equivalent — New cardholders earn 1% for the first 6 months on credit card bills issued by other UAE banks and paid through the Liv X app, then 0.5%. Needs at least AED 1 of retail spend on the card in the same month. Emirates NBD Group credit cards are excluded",
     "reward_type": [
-      "Cashback",
-      "AirMiles",
-      "Points"
+      "Cashback"
     ],
     "key_benefits": [
       "Airport Lounge Access: Up to 8 lounge visits or dining offers per calendar year.",
@@ -1555,14 +1543,13 @@
       "dining_percent": null,
       "utilities_telecom_percent": 0.1,
       "education_percent": null,
-      "monthly_cap_aed": 1500,
+      "monthly_cap_aed": 250,
       "international_percent": null,
       "other_percent": 4.0
     },
     "source_urls": [
       "https://kredit.ae/credit-cards/liv-cashback-plus-credit-card/details",
-      "https://www.liv.me/-/media/liv/website/pdf/2024/kfs/apr/liv-credit-card-key-facts-statement-kfs-english.pdf",
-      "https://creditcardfinder.ae/credit-card/liv-cashback-credit-card/"
+      "https://www.liv.me/-/media/liv/website/pdf/2024/kfs/apr/liv-credit-card-key-facts-statement-kfs-english.pdf"
     ],
     "first_year_free": true,
     "min_monthly_spend_aed": 750,
@@ -1573,7 +1560,7 @@
       "noon",
       "airport_lounge"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "dib-skywards-signature-credit-card",
@@ -1630,7 +1617,7 @@
       "airport_lounge",
       "valet"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "dib-skywards-infinite-credit-card",
@@ -1687,7 +1674,7 @@
       "airport_lounge",
       "valet"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "liv-tamayaz-world-card",
@@ -1731,8 +1718,7 @@
     },
     "source_urls": [
       "https://kredit.ae/credit-cards/liv-tamayaz-world-card/details",
-      "https://www.liv.me/-/media/liv/website/pdf/kfs/liv_tamayaz_credit_card_kfs.pdf",
-      "https://creditcardfinder.ae/credit-card/liv-tamayaz-world-credit-card/"
+      "https://www.liv.me/-/media/liv/website/pdf/kfs/liv_tamayaz_credit_card_kfs.pdf"
     ],
     "first_year_free": null,
     "min_monthly_spend_aed": 1500,
@@ -1740,26 +1726,25 @@
     "apply_url": null,
     "ecosystem_tags": [
       "noon",
-      "talabat",
       "cinema_bogo",
       "airport_lounge"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "enbd-marriott-bonvoy-world-elite",
     "card_name": "ENBD Marriott Bonvoy World Elite",
     "bank_name": "ENBD",
     "is_islamic": false,
-    "network": "Mastercard",
+    "network": "Visa",
     "tier": "World Elite",
     "min_salary_aed": 25000,
-    "annual_fee_aed": 1575,
+    "annual_fee_aed": 2625,
     "is_free_for_life": false,
     "annual_fee_waiver_condition": null,
     "monthly_interest_rate_percent": 3.25,
     "fx_fee_percent": 1.99,
-    "welcome_bonus": "Up to 200,000 Marriott Bonvoy Points — Earn 100,000 points on activation and joining-fee payment, plus 100,000 after USD 15,000 retail spend in the first three billing statements. This offer applies to cards issued between 15 September and 30 November 2026",
+    "welcome_bonus": "Up to 150,000 Marriott Bonvoy Points — Half of the 150,000 points arrives on activation and joining-fee payment, and the other half after USD 15,000 retail spend in the first three billing statements",
     "reward_type": [
       "Points",
       "Retail_Cobrand"
@@ -1797,7 +1782,7 @@
       "airport_lounge",
       "golf"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "enbd-u-by-emaar-signature-credit-card",
@@ -1807,12 +1792,12 @@
     "network": "Visa",
     "tier": "Signature",
     "min_salary_aed": 12000,
-    "annual_fee_aed": 262,
+    "annual_fee_aed": 1575,
     "is_free_for_life": false,
     "annual_fee_waiver_condition": null,
     "monthly_interest_rate_percent": 3.69,
     "fx_fee_percent": 1.99,
-    "welcome_bonus": "Up to 25,000 UPoints",
+    "welcome_bonus": "Up to 150,000 Points",
     "reward_type": [
       "Points",
       "Retail_Cobrand"
@@ -1854,7 +1839,7 @@
       "airport_lounge",
       "golf"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "enbd-visa-flexi-credit-card",
@@ -1864,12 +1849,12 @@
     "network": "Visa",
     "tier": null,
     "min_salary_aed": 12000,
-    "annual_fee_aed": 735,
+    "annual_fee_aed": 1575,
     "is_free_for_life": false,
     "annual_fee_waiver_condition": null,
     "monthly_interest_rate_percent": 3.69,
     "fx_fee_percent": 1.99,
-    "welcome_bonus": "Up to 25,000 UPoints",
+    "welcome_bonus": "Up to 150,000 Points",
     "reward_type": [
       "Points"
     ],
@@ -1908,7 +1893,7 @@
     "ecosystem_tags": [
       "careem"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "enbd-u-by-emaar-infinite-emirati-credit-card",
@@ -1970,7 +1955,7 @@
       "valet",
       "golf"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "enbd-etihad-guest-visa-elevate-credit-card",
@@ -1985,9 +1970,10 @@
     "annual_fee_waiver_condition": null,
     "monthly_interest_rate_percent": 3.25,
     "fx_fee_percent": 1.99,
-    "welcome_bonus": "Up to 200,000 Bonus Etihad Guest Miles — 40,000 on joining, up to 160,000 more on spend; Earn 40,000 miles on payment of the joining fee, 60,000 miles on spending AED 90,000 within 6 months, and 100,000 miles on spending AED 120,000 within 6 months of card issuance",
+    "welcome_bonus": "Up to 150,000 Points — 40,000 on joining, up to 160,000 more on spend; Earn 40,000 miles on payment of the joining fee, 60,000 miles on spending AED 90,000 within 6 months, and 100,000 miles on spending AED 120,000 within 6 months of card issuance",
     "reward_type": [
-      "AirMiles"
+      "AirMiles",
+      "Points"
     ],
     "key_benefits": [
       "Etihad Guest Gold Tier Fast-Track: Upgrade after 1 return Etihad flight",
@@ -2026,7 +2012,7 @@
       "airport_lounge",
       "valet"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "emirates-islamic-fc-barcelona-credit-card",
@@ -2041,10 +2027,9 @@
     "annual_fee_waiver_condition": null,
     "monthly_interest_rate_percent": 3.69,
     "fx_fee_percent": 2.54,
-    "welcome_bonus": "30,000 Etihad Guest Miles",
+    "welcome_bonus": "up to AED 500 on qualifying spend in 60 days",
     "reward_type": [
-      "Cashback",
-      "AirMiles"
+      "Cashback"
     ],
     "key_benefits": [
       "Airport Lounge Access: 1,200+ lounges via Visa Airport Companion",
@@ -2079,13 +2064,13 @@
     "early_cancellation_fee_aed": null,
     "apply_url": null,
     "ecosystem_tags": [
+      "etihad_guest",
       "noon",
-      "careem",
       "cinema_bogo",
       "airport_lounge",
       "valet"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "cbd-one-credit-card",
@@ -2096,7 +2081,7 @@
     "tier": null,
     "min_salary_aed": 5000,
     "annual_fee_aed": 0,
-    "is_free_for_life": true,
+    "is_free_for_life": false,
     "annual_fee_waiver_condition": null,
     "monthly_interest_rate_percent": 3.85,
     "fx_fee_percent": 3.5,
@@ -2129,8 +2114,7 @@
     },
     "source_urls": [
       "https://kredit.ae/credit-cards/cbd-one-credit-card/details",
-      "https://www.cbd.ae/docs/default-source/document/cards/cbd-kfs-conventional_cbd-one-cc.pdf?sfvrsn=9ba9066b_4",
-      "https://creditcardfinder.ae/credit-card/cbd-one-credit-card/"
+      "https://www.cbd.ae/docs/default-source/document/cards/cbd-kfs-conventional_cbd-one-cc.pdf?sfvrsn=9ba9066b_4"
     ],
     "first_year_free": true,
     "min_monthly_spend_aed": 135,
@@ -2142,7 +2126,7 @@
       "careem",
       "airport_lounge"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "rakbank-rakislamic-watani-credit-card",
@@ -2152,12 +2136,12 @@
     "network": null,
     "tier": null,
     "min_salary_aed": 15000,
-    "annual_fee_aed": 0,
-    "is_free_for_life": true,
+    "annual_fee_aed": 630,
+    "is_free_for_life": false,
     "annual_fee_waiver_condition": null,
     "monthly_interest_rate_percent": 2.75,
     "fx_fee_percent": 1.15,
-    "welcome_bonus": "AED 1,000 cashback — on AED 10,000 minimum spend within the first 3 statement cycles; Earn 50,000 RAKrewards after spending AED 10,000 within the first 3 statement cycles from card issuance",
+    "welcome_bonus": "AED 1,000 cashback — on AED 5,000 minimum spend; Apply in the Rakbank app by 31 December 2026 as a new customer or one with no Rakbank Islamic product and spend AED 5,000 within 60 days for AED 500, paid after the promotion ends. Self-employed customers and staff are excluded",
     "reward_type": [
       "Cashback",
       "Points"
@@ -2198,7 +2182,7 @@
       "noon",
       "airport_lounge"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "adcb-lulu-titanium-credit-card",
@@ -2208,8 +2192,8 @@
     "network": "Mastercard",
     "tier": "Titanium",
     "min_salary_aed": 5000,
-    "annual_fee_aed": 0,
-    "is_free_for_life": true,
+    "annual_fee_aed": 262,
+    "is_free_for_life": false,
     "annual_fee_waiver_condition": null,
     "monthly_interest_rate_percent": 3.69,
     "fx_fee_percent": 2.99,
@@ -2240,8 +2224,7 @@
     },
     "source_urls": [
       "https://kredit.ae/credit-cards/adcb-lulu-titanium-credit-card/details",
-      "https://www.adcb.com/en/multimedia/kfs/credit-cards-kfs.pdf",
-      "https://creditcardfinder.ae/credit-card/adcb-lulu-titanium-credit-card/"
+      "https://www.adcb.com/en/multimedia/kfs/credit-cards-kfs.pdf"
     ],
     "first_year_free": true,
     "min_monthly_spend_aed": null,
@@ -2251,7 +2234,7 @@
       "noon",
       "talabat"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "adcb-touchpoints-infinite-credit-card",
@@ -2261,12 +2244,12 @@
     "network": "Visa",
     "tier": "Infinite",
     "min_salary_aed": 25000,
-    "annual_fee_aed": 1050,
+    "annual_fee_aed": 383,
     "is_free_for_life": false,
     "annual_fee_waiver_condition": null,
     "monthly_interest_rate_percent": 3.69,
     "fx_fee_percent": 2.99,
-    "welcome_bonus": "15,000 bonus TouchPoints — Bonus TouchPoints after AED 15,000 eligible spend in a month; Receive 15,000 bonus TouchPoints in an eligible month when you spend AED 15,000 or more; Issued within 60 days of the fee; valid 6 months. One two-night stay at expedia.ae/adcb, base rate only. Not valid at Marriott, Hilton, IHG, Radisson, Wyndham, Four Seasons, Emaar, Rove or Atlantis hotels or other chains on Expedia's exclusion list",
+    "welcome_bonus": "up to AED 1,200 — Issued within 60 days of the fee; valid 6 months. One two-night stay at expedia.ae/adcb, base rate only. Not valid at Marriott, Hilton, IHG, Radisson, Wyndham, Four Seasons, Emaar, Rove or Atlantis hotels or other chains on Expedia's exclusion list",
     "reward_type": [
       "Points"
     ],
@@ -2296,8 +2279,7 @@
     },
     "source_urls": [
       "https://kredit.ae/credit-cards/adcb-touchpoints-infinite-credit-card/details",
-      "https://www.adcb.com/en/multimedia/kfs/credit-cards-kfs.pdf",
-      "https://creditcardfinder.ae/credit-card/adcb-touchpoints-infinite-credit-card/"
+      "https://www.adcb.com/en/multimedia/kfs/credit-cards-kfs.pdf"
     ],
     "first_year_free": null,
     "min_monthly_spend_aed": null,
@@ -2308,24 +2290,25 @@
       "airport_lounge",
       "golf"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "adcb-islamic-emirati-credit-card",
-    "card_name": "ADCB Islamic Emirati Credit Card",
+    "card_name": "ADCB Emirati Islamic Credit Card",
     "bank_name": "ADCB",
     "is_islamic": true,
     "network": "Visa",
     "tier": null,
     "min_salary_aed": 8000,
-    "annual_fee_aed": 945,
+    "annual_fee_aed": 383,
     "is_free_for_life": false,
-    "annual_fee_waiver_condition": null,
+    "annual_fee_waiver_condition": "No joining fee",
     "monthly_interest_rate_percent": 3.69,
     "fx_fee_percent": 2.99,
-    "welcome_bonus": "AED 1,000 cashback",
+    "welcome_bonus": "up to AED 1,200",
     "reward_type": [
-      "Cashback"
+      "Cashback",
+      "AirMiles"
     ],
     "key_benefits": [
       "Unlimited worldwide lounge access: Unlimited visits to 1,000+ lounges for you and a guest.",
@@ -2336,15 +2319,15 @@
     ],
     "lifestyle_perks": {
       "lounge_access": "Unlimited visits to 1,000+ lounges for you and a guest.",
-      "cinema_offers": null,
+      "cinema_offers": "0% 50%",
       "golf_access": false,
       "valet_parking": false,
       "valet_locations": []
     },
     "cashback_rates": {
       "groceries_percent": null,
-      "fuel_percent": null,
-      "dining_percent": null,
+      "fuel_percent": 7.0,
+      "dining_percent": 7.0,
       "utilities_telecom_percent": null,
       "education_percent": null,
       "monthly_cap_aed": 1500,
@@ -2363,7 +2346,7 @@
       "noon",
       "airport_lounge"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "adcb-private-world-elite-credit-card",
@@ -2373,7 +2356,7 @@
     "network": "Mastercard",
     "tier": "World Elite",
     "min_salary_aed": null,
-    "annual_fee_aed": 7875,
+    "annual_fee_aed": 1050,
     "is_free_for_life": false,
     "annual_fee_waiver_condition": null,
     "monthly_interest_rate_percent": null,
@@ -2416,11 +2399,10 @@
     "apply_url": null,
     "ecosystem_tags": [
       "noon",
-      "careem",
       "airport_lounge",
       "valet"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "hsbc-skywards-signature-credit-card",
@@ -2435,7 +2417,7 @@
     "annual_fee_waiver_condition": null,
     "monthly_interest_rate_percent": null,
     "fx_fee_percent": 2.1,
-    "welcome_bonus": "Signup miles — Welcome-spend miles; Spend AED 20,000 on eligible purchases within 60 days of account opening. Balance transfers, cash, fees and spending above the credit limit do not qualify. The same spend qualifies for Skywards Silver membership",
+    "welcome_bonus": "AED 1,000 online cashback — Welcome-spend miles; Spend AED 20,000 on eligible purchases within 60 days of account opening. Balance transfers, cash, fees and spending above the credit limit do not qualify. The same spend qualifies for Skywards Silver membership",
     "reward_type": [
       "Cashback",
       "AirMiles"
@@ -2475,11 +2457,9 @@
     "ecosystem_tags": [
       "skywards",
       "noon",
-      "careem",
-      "cinema_bogo",
       "airport_lounge"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "hsbc-skywards-infinite-credit-card",
@@ -2538,7 +2518,7 @@
       "cinema_bogo",
       "airport_lounge"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "dib-skywards-platinum-credit-card",
@@ -2593,7 +2573,7 @@
       "skywards",
       "noon"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "adib-skywards-signature-credit-card",
@@ -2606,7 +2586,7 @@
     "annual_fee_aed": 1575,
     "is_free_for_life": false,
     "annual_fee_waiver_condition": null,
-    "monthly_interest_rate_percent": null,
+    "monthly_interest_rate_percent": 3.75,
     "fx_fee_percent": 2.415,
     "welcome_bonus": "50,000 Marriott Bonvoy points — Activate and make the first eligible retail purchase within 30 days of issuance. Emirates employees are excluded. One-time offer; cancelled and re-applied cards and card upgrades do not qualify",
     "reward_type": [
@@ -2651,7 +2631,7 @@
       "airport_lounge",
       "valet"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "adib-skywards-infinite-credit-card",
@@ -2664,7 +2644,7 @@
     "annual_fee_aed": 4725,
     "is_free_for_life": false,
     "annual_fee_waiver_condition": null,
-    "monthly_interest_rate_percent": null,
+    "monthly_interest_rate_percent": 3.75,
     "fx_fee_percent": 2.415,
     "welcome_bonus": "50,000 Marriott Bonvoy points — Activate and make the first eligible retail purchase within 30 days of issuance. Emirates employees are excluded. One-time offer; cancelled and re-applied cards and card upgrades do not qualify",
     "reward_type": [
@@ -2709,7 +2689,7 @@
       "airport_lounge",
       "valet"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "citi-ultima-credit-card",
@@ -2719,7 +2699,7 @@
     "network": null,
     "tier": null,
     "min_salary_aed": 36750,
-    "annual_fee_aed": 3150,
+    "annual_fee_aed": 1575,
     "is_free_for_life": false,
     "annual_fee_waiver_condition": null,
     "monthly_interest_rate_percent": null,
@@ -2768,7 +2748,7 @@
       "valet",
       "golf"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "dib-shams-infinite-credit-card",
@@ -2778,9 +2758,9 @@
     "network": "Visa",
     "tier": "Infinite",
     "min_salary_aed": 20000,
-    "annual_fee_aed": 734,
+    "annual_fee_aed": 735,
     "is_free_for_life": false,
-    "annual_fee_waiver_condition": null,
+    "annual_fee_waiver_condition": "No joining fee",
     "monthly_interest_rate_percent": 3.69,
     "fx_fee_percent": null,
     "welcome_bonus": "200,000 Wala'a Rewards — Spend USD 15,000 in the first 90 days; New DIB covered-card customers issued SHAMS Infinite by 31 December 2026 can earn 200,000 Wala'a Rewards after USD 15,000 of eligible retail spend posts within 90 days. Worth AED 1,000 when redeemed for travel, hotels or bills; Earn 20% on eligible Amazon, Deliveroo, Dubai Now, noon and Talabat transactions. Cashback is capped at AED 25 per merchant and AED 150 total per month for the first three calendar months",
@@ -2831,7 +2811,7 @@
       "valet",
       "golf"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "dib-consumer-cashback-platinum-credit-card",
@@ -2882,7 +2862,7 @@
     "ecosystem_tags": [
       "noon"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "dib-consumer-cashback-reward-credit-card",
@@ -2933,7 +2913,7 @@
     "ecosystem_tags": [
       "noon"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "liv-cashback-credit-card",
@@ -2943,16 +2923,14 @@
     "network": null,
     "tier": null,
     "min_salary_aed": 5000,
-    "annual_fee_aed": 0,
-    "is_free_for_life": true,
+    "annual_fee_aed": 735,
+    "is_free_for_life": false,
     "annual_fee_waiver_condition": null,
     "monthly_interest_rate_percent": 3.49,
     "fx_fee_percent": 1.99,
-    "welcome_bonus": "AED 1,000 equivalent",
+    "welcome_bonus": "AED 1,000 equivalent — New cardholders earn 1% for the first 6 months on credit card bills issued by other UAE banks and paid through the Liv X app, then 0.5%. Needs at least AED 1 of retail spend on the card in the same month. Emirates NBD Group credit cards are excluded",
     "reward_type": [
-      "Cashback",
-      "AirMiles",
-      "Points"
+      "Cashback"
     ],
     "key_benefits": [
       "Airport Lounge Access: Up to 4 lounge visits or dining offers per calendar year.",
@@ -2974,26 +2952,24 @@
       "dining_percent": null,
       "utilities_telecom_percent": 0.1,
       "education_percent": null,
-      "monthly_cap_aed": 750,
+      "monthly_cap_aed": 250,
       "international_percent": null,
       "other_percent": 2.0
     },
     "source_urls": [
       "https://kredit.ae/credit-cards/liv-cashback-credit-card/details",
-      "https://www.liv.me/-/media/liv/website/pdf/2024/kfs/apr/liv-credit-card-key-facts-statement-kfs-english.pdf",
-      "https://creditcardfinder.ae/credit-card/liv-cashback-credit-card/"
+      "https://www.liv.me/-/media/liv/website/pdf/2024/kfs/apr/liv-credit-card-key-facts-statement-kfs-english.pdf"
     ],
     "first_year_free": true,
-    "min_monthly_spend_aed": 750,
+    "min_monthly_spend_aed": 5000,
     "early_cancellation_fee_aed": null,
     "apply_url": null,
     "ecosystem_tags": [
       "skywards",
       "noon",
-      "cinema_bogo",
       "airport_lounge"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "liv-tamayaz-platinum-card",
@@ -3003,8 +2979,8 @@
     "network": null,
     "tier": "Platinum",
     "min_salary_aed": 5000,
-    "annual_fee_aed": 0,
-    "is_free_for_life": true,
+    "annual_fee_aed": 735,
+    "is_free_for_life": false,
     "annual_fee_waiver_condition": null,
     "monthly_interest_rate_percent": 3.49,
     "fx_fee_percent": 1.99,
@@ -3038,8 +3014,7 @@
     },
     "source_urls": [
       "https://kredit.ae/credit-cards/liv-tamayaz-platinum-card/details",
-      "https://www.liv.me/-/media/liv/website/pdf/kfs/liv_tamayaz_credit_card_kfs.pdf",
-      "https://creditcardfinder.ae/credit-card/liv-tamayaz-platinum-credit-card/"
+      "https://www.liv.me/-/media/liv/website/pdf/kfs/liv_tamayaz_credit_card_kfs.pdf"
     ],
     "first_year_free": true,
     "min_monthly_spend_aed": 750,
@@ -3051,7 +3026,7 @@
       "cinema_bogo",
       "airport_lounge"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "adcb-talabat-credit-card",
@@ -3061,20 +3036,18 @@
     "network": null,
     "tier": null,
     "min_salary_aed": 5000,
-    "annual_fee_aed": 0,
-    "is_free_for_life": true,
+    "annual_fee_aed": 383,
+    "is_free_for_life": false,
     "annual_fee_waiver_condition": null,
     "monthly_interest_rate_percent": 3.69,
     "fx_fee_percent": null,
-    "welcome_bonus": "AED 1,200 Expedia.ae Voucher — New cardholders applying digitally can get AED 750 talabat credit after AED 5,000 spend in 45 days; existing cardholders can get AED 200; One-time reward credited to the primary cardholder’s talabat Pay account within 90 days of issuance. Existing card conversions and repeat Talabat card applications do not qualify",
+    "welcome_bonus": "up to AED 1,200 — New cardholders applying digitally can get AED 750 talabat credit after AED 5,000 spend in 45 days; existing cardholders can get AED 200; One-time reward credited to the primary cardholder’s talabat Pay account within 90 days of issuance. Existing card conversions and repeat Talabat card applications do not qualify",
     "reward_type": [
       "Retail_Cobrand"
     ],
     "key_benefits": [
       "Unlimited Free Delivery: on eligible talabat orders (min AED 50 on food or AED 100 on groceries/pharmacy).",
       "Airport Lounge Access: 4 complimentary visits to 25+ lounges worldwide.",
-      "Booking.com Cashback: Up to 10% cashback on eligible bookings via booking.com/mastercardmea.",
-      "Cleartrip Discounts: 8% off on air tickets and hotel bookings with Cleartrip using promo code MCPLATINUM.",
       "Easy Payment Plans: Convert purchases, balances, or credit card loans into 0% instalments."
     ],
     "lifestyle_perks": {
@@ -3096,8 +3069,7 @@
     },
     "source_urls": [
       "https://kredit.ae/credit-cards/adcb-talabat-credit-card/details",
-      "https://www.adcb.com/en/multimedia/kfs/credit-cards-kfs.pdf",
-      "https://creditcardfinder.ae/credit-card/adcb-talabat-credit-card/"
+      "https://www.adcb.com/en/multimedia/kfs/credit-cards-kfs.pdf"
     ],
     "first_year_free": true,
     "min_monthly_spend_aed": null,
@@ -3108,7 +3080,7 @@
       "talabat",
       "airport_lounge"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "fab-islamic-cashback-credit-card",
@@ -3129,7 +3101,7 @@
     ],
     "key_benefits": [
       "Airport Lounge Access: Unlimited access to 850+ lounges worldwide for the cardholder and one guest.",
-      "Airport Transfers: Two complimentary airport transfers."
+      "Airport Transfers: One complimentary airport transfer."
     ],
     "lifestyle_perks": {
       "lounge_access": "Unlimited access to 850+ lounges worldwide for the cardholder and one guest.",
@@ -3150,8 +3122,7 @@
     },
     "source_urls": [
       "https://kredit.ae/credit-cards/fab-islamic-cashback-credit-card/details",
-      "https://www.bankfab.com/-/media/fab-uds/personal/key-facts-statements/fab-islamic/fab-credit-cards-islamic-key-facts-statement.pdf?view=1",
-      "https://creditcardfinder.ae/credit-card/fab-cashback-credit-card/"
+      "https://www.bankfab.com/-/media/fab-uds/personal/key-facts-statements/fab-islamic/fab-credit-cards-islamic-key-facts-statement.pdf?view=1"
     ],
     "first_year_free": null,
     "min_monthly_spend_aed": null,
@@ -3162,7 +3133,7 @@
       "careem",
       "airport_lounge"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "fab-emirati-islamic-credit-card",
@@ -3219,7 +3190,7 @@
       "airport_lounge",
       "valet"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "rakbank-world-credit-card",
@@ -3229,12 +3200,12 @@
     "network": "Mastercard",
     "tier": "World",
     "min_salary_aed": 20000,
-    "annual_fee_aed": 998,
+    "annual_fee_aed": 1575,
     "is_free_for_life": false,
-    "annual_fee_waiver_condition": null,
+    "annual_fee_waiver_condition": "No joining fee",
     "monthly_interest_rate_percent": null,
     "fx_fee_percent": null,
-    "welcome_bonus": "AED 750 Welcome Bonus — Apply through the Rakbank app 31 Aug-15 Nov 2026 without holding a Rakbank card, then spend AED 10,000 within 60 days; Apply for and be issued the card via the Rakbank digital app, 31 Aug-15 Nov 2026 (new to Rakbank credit cards), then spend AED 10,000 within 60 days of issuance for an AED 750 cashback, credited within 90 business days after the promo ends",
+    "welcome_bonus": "Fee waiver",
     "reward_type": [
       "Cashback"
     ],
@@ -3275,7 +3246,7 @@
       "careem",
       "airport_lounge"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "rakbank-titanium-credit-card",
@@ -3285,18 +3256,17 @@
     "network": "Visa",
     "tier": "Titanium",
     "min_salary_aed": 8000,
-    "annual_fee_aed": 0,
-    "is_free_for_life": true,
+    "annual_fee_aed": 104,
+    "is_free_for_life": false,
     "annual_fee_waiver_condition": null,
-    "monthly_interest_rate_percent": null,
+    "monthly_interest_rate_percent": 3.65,
     "fx_fee_percent": null,
     "welcome_bonus": "AED 500 Welcome Bonus — Apply through the Rakbank app 31 Aug-15 Nov 2026 without holding a Rakbank card, then spend AED 5,000 within 60 days; Existing Rakbank customers without a Rakbank credit card can apply in its app by 15 Nov 2026 and spend AED 5,000 within 60 days of issuance for AED 500 cashback. Self-employed customers and bank staff are excluded",
     "reward_type": [
       "Cashback"
     ],
     "key_benefits": [
-      "Video Streaming Cashback: Up to 50% cashback on eligible video-streaming payments.",
-      "Complimentary Travel Insurance: Complimentary travel insurance included with the card."
+      "Video Streaming Cashback: Up to 50% cashback on eligible video-streaming payments."
     ],
     "lifestyle_perks": {
       "lounge_access": null,
@@ -3307,10 +3277,10 @@
     },
     "cashback_rates": {
       "groceries_percent": 5.0,
-      "fuel_percent": null,
+      "fuel_percent": 0.25,
       "dining_percent": 5.0,
       "utilities_telecom_percent": 0.25,
-      "education_percent": null,
+      "education_percent": 0.25,
       "monthly_cap_aed": 100,
       "international_percent": null,
       "other_percent": 1.0
@@ -3331,7 +3301,7 @@
       "to": "#DC2626",
       "ink": "light"
     },
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "rakbank-red-credit-card",
@@ -3341,14 +3311,15 @@
     "network": null,
     "tier": null,
     "min_salary_aed": 5000,
-    "annual_fee_aed": 0,
-    "is_free_for_life": true,
+    "annual_fee_aed": 104,
+    "is_free_for_life": false,
     "annual_fee_waiver_condition": null,
-    "monthly_interest_rate_percent": null,
+    "monthly_interest_rate_percent": 3.65,
     "fx_fee_percent": null,
     "welcome_bonus": "AED 300 Welcome Bonus — Apply through the Rakbank app 31 Aug-15 Nov 2026 without holding a Rakbank card, then spend AED 3,000 within 60 days; Existing Rakbank customers without a Rakbank credit card can apply in the app by 15 Nov 2026 and spend AED 3,000 within 60 days of issuance for AED 300 cashback. Self-employed customers and bank staff are excluded",
     "reward_type": [
-      "Cashback"
+      "Cashback",
+      "AirMiles"
     ],
     "key_benefits": [
       "Free Monthly International Transfer: One free international transfer every month through MoneyTransfer.",
@@ -3364,10 +3335,10 @@
     },
     "cashback_rates": {
       "groceries_percent": null,
-      "fuel_percent": null,
+      "fuel_percent": 0.25,
       "dining_percent": null,
       "utilities_telecom_percent": 0.25,
-      "education_percent": null,
+      "education_percent": 0.25,
       "monthly_cap_aed": 300,
       "international_percent": null,
       "other_percent": 1.5
@@ -3383,7 +3354,7 @@
     "ecosystem_tags": [
       "noon"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "rakbank-air-arabia-platinum-credit-card",
@@ -3437,7 +3408,7 @@
       "noon",
       "careem"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "enbd-visa-infinite-credit-card",
@@ -3447,12 +3418,12 @@
     "network": "Visa",
     "tier": "Infinite",
     "min_salary_aed": 30000,
-    "annual_fee_aed": 1575,
+    "annual_fee_aed": 2625,
     "is_free_for_life": false,
     "annual_fee_waiver_condition": null,
     "monthly_interest_rate_percent": 3.25,
     "fx_fee_percent": 1.99,
-    "welcome_bonus": "up to 25,000 Darna Points",
+    "welcome_bonus": "Up to 150,000 Points",
     "reward_type": [
       "Points"
     ],
@@ -3496,7 +3467,7 @@
       "valet",
       "golf"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "enbd-mastercard-platinum-credit-card",
@@ -3506,12 +3477,12 @@
     "network": "Mastercard",
     "tier": "Platinum",
     "min_salary_aed": 12000,
-    "annual_fee_aed": 735,
+    "annual_fee_aed": 1575,
     "is_free_for_life": false,
     "annual_fee_waiver_condition": "The product page advertises no annual fees without publishing the waiver conditions; Standard KFS annual fees are AED 735 for Platinum and AED 420 for Titanium, subject to any qualifying promotional waiver",
     "monthly_interest_rate_percent": 3.69,
     "fx_fee_percent": 1.99,
-    "welcome_bonus": "Up to 25,000 UPoints",
+    "welcome_bonus": "Up to 150,000 Points",
     "reward_type": [
       "Points"
     ],
@@ -3550,7 +3521,7 @@
       "airport_lounge",
       "golf"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "enbd-mastercard-titanium-credit-card",
@@ -3560,12 +3531,12 @@
     "network": "Mastercard",
     "tier": "Titanium",
     "min_salary_aed": 5000,
-    "annual_fee_aed": 420,
+    "annual_fee_aed": 1575,
     "is_free_for_life": false,
     "annual_fee_waiver_condition": null,
     "monthly_interest_rate_percent": 3.69,
     "fx_fee_percent": 1.99,
-    "welcome_bonus": "Up to 25,000 UPoints",
+    "welcome_bonus": "Up to 150,000 Points",
     "reward_type": [
       "Points"
     ],
@@ -3603,7 +3574,7 @@
     "ecosystem_tags": [
       "airport_lounge"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "enbd-go4it-platinum-credit-card",
@@ -3613,12 +3584,12 @@
     "network": "Visa",
     "tier": "Platinum",
     "min_salary_aed": 12000,
-    "annual_fee_aed": 209,
+    "annual_fee_aed": 1575,
     "is_free_for_life": false,
     "annual_fee_waiver_condition": null,
     "monthly_interest_rate_percent": 3.69,
     "fx_fee_percent": 1.99,
-    "welcome_bonus": "Up to 25,000 UPoints",
+    "welcome_bonus": "Up to 150,000 Points",
     "reward_type": [
       "Points"
     ],
@@ -3656,22 +3627,22 @@
     "ecosystem_tags": [
       "cinema_bogo"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "enbd-lulu-247-titanium-credit-card",
     "card_name": "ENBD Lulu 247 Titanium Credit Card",
     "bank_name": "ENBD",
     "is_islamic": false,
-    "network": "Mastercard",
+    "network": "Visa",
     "tier": "Titanium",
     "min_salary_aed": 5000,
-    "annual_fee_aed": 0,
-    "is_free_for_life": true,
+    "annual_fee_aed": 262,
+    "is_free_for_life": false,
     "annual_fee_waiver_condition": null,
     "monthly_interest_rate_percent": 3.69,
     "fx_fee_percent": 1.99,
-    "welcome_bonus": "500 LuLu Points",
+    "welcome_bonus": "Up to 150,000 Points",
     "reward_type": [
       "Points",
       "Retail_Cobrand"
@@ -3703,22 +3674,22 @@
     "early_cancellation_fee_aed": null,
     "apply_url": null,
     "ecosystem_tags": [],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "enbd-webshopper-credit-card",
     "card_name": "ENBD Webshopper Credit Card",
     "bank_name": "ENBD",
     "is_islamic": false,
-    "network": "Mastercard",
+    "network": "Visa",
     "tier": null,
     "min_salary_aed": 5000,
-    "annual_fee_aed": 52,
+    "annual_fee_aed": 1575,
     "is_free_for_life": false,
     "annual_fee_waiver_condition": null,
     "monthly_interest_rate_percent": 3.69,
     "fx_fee_percent": 1.99,
-    "welcome_bonus": "Up to 25,000 UPoints",
+    "welcome_bonus": "Up to 150,000 Points",
     "reward_type": [
       "Points"
     ],
@@ -3752,7 +3723,7 @@
     "early_cancellation_fee_aed": null,
     "apply_url": null,
     "ecosystem_tags": [],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "fab-blue-infinite-credit-card",
@@ -3762,11 +3733,11 @@
     "network": "Visa",
     "tier": "Infinite",
     "min_salary_aed": 40000,
-    "annual_fee_aed": 0,
-    "is_free_for_life": true,
+    "annual_fee_aed": 1575,
+    "is_free_for_life": false,
     "annual_fee_waiver_condition": null,
     "monthly_interest_rate_percent": 3.99,
-    "fx_fee_percent": 2.61,
+    "fx_fee_percent": 2.74,
     "welcome_bonus": "AED 5,000 Welcome Offer for UAE Nationals — AED 5,000 in Al-Futtaim FAB Rewards after AED 12,000 eligible retail spend in each of the first three 30-day cycles; For UAE nationals applying 24 September–23 November 2026. Spend AED 12,000 in eligible retail purchases in each of the first three 30-day cycles. Balance transfers, Quick Cash and payment plans are excluded; rewards arrive within 90 days",
     "reward_type": [
       "Cashback"
@@ -3805,7 +3776,7 @@
       "noon",
       "airport_lounge"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "fab-blue-platinum-credit-card",
@@ -3815,11 +3786,11 @@
     "network": null,
     "tier": "Platinum",
     "min_salary_aed": 8000,
-    "annual_fee_aed": 0,
-    "is_free_for_life": true,
+    "annual_fee_aed": 1575,
+    "is_free_for_life": false,
     "annual_fee_waiver_condition": null,
     "monthly_interest_rate_percent": 3.99,
-    "fx_fee_percent": 2.61,
+    "fx_fee_percent": 2.74,
     "welcome_bonus": null,
     "reward_type": [
       "Cashback"
@@ -3857,7 +3828,7 @@
     "ecosystem_tags": [
       "noon"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "blue-fab-signature-credit-card",
@@ -3867,11 +3838,11 @@
     "network": "Visa",
     "tier": "Signature",
     "min_salary_aed": 15000,
-    "annual_fee_aed": 0,
-    "is_free_for_life": true,
+    "annual_fee_aed": 1575,
+    "is_free_for_life": false,
     "annual_fee_waiver_condition": null,
     "monthly_interest_rate_percent": 3.99,
-    "fx_fee_percent": 2.61,
+    "fx_fee_percent": 2.74,
     "welcome_bonus": null,
     "reward_type": [
       "Cashback"
@@ -3910,7 +3881,7 @@
       "noon",
       "airport_lounge"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "fab-du-titanium-credit-card",
@@ -3920,11 +3891,11 @@
     "network": "Mastercard",
     "tier": "Titanium",
     "min_salary_aed": 5000,
-    "annual_fee_aed": 0,
-    "is_free_for_life": true,
+    "annual_fee_aed": 1575,
+    "is_free_for_life": false,
     "annual_fee_waiver_condition": null,
     "monthly_interest_rate_percent": 3.5,
-    "fx_fee_percent": 2.61,
+    "fx_fee_percent": 2.74,
     "welcome_bonus": null,
     "reward_type": [
       "Points"
@@ -3964,7 +3935,7 @@
       "talabat",
       "airport_lounge"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "mashreq-solitaire-credit-card",
@@ -3979,7 +3950,7 @@
     "annual_fee_waiver_condition": null,
     "monthly_interest_rate_percent": 3.85,
     "fx_fee_percent": null,
-    "welcome_bonus": "AED 500 — AED 2,500 for applicants without an existing Mashreq credit card, or AED 500 for recent cardholders, after AED 9,000 of eligible spend in the first two months of card issuance",
+    "welcome_bonus": "AED 2,500 Welcome Bonus — AED 2,500 for applicants without an existing Mashreq credit card, or AED 500 for recent cardholders, after AED 9,000 of eligible spend in the first two months of card issuance",
     "reward_type": [
       "Points"
     ],
@@ -4012,8 +3983,7 @@
     },
     "source_urls": [
       "https://kredit.ae/credit-cards/mashreq-solitaire-credit-card/details",
-      "https://www.mashreq.com/-/jssmedia/pdfs/neo/cards/KFS-TnC/Mashreq-Cards-KFS-new-en-ar.ashx",
-      "https://creditcardfinder.ae/credit-card/mashreq-solitaire-credit-card/"
+      "https://www.mashreq.com/-/jssmedia/pdfs/neo/cards/KFS-TnC/Mashreq-Cards-KFS-new-en-ar.ashx"
     ],
     "first_year_free": null,
     "min_monthly_spend_aed": null,
@@ -4025,7 +3995,7 @@
       "valet",
       "golf"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "mashreq-platinum-plus-credit-card",
@@ -4068,8 +4038,7 @@
     },
     "source_urls": [
       "https://kredit.ae/credit-cards/mashreq-platinum-plus-credit-card/details",
-      "https://www.mashreq.com/-/jssmedia/pdfs/neo/cards/KFS-TnC/Mashreq-Cards-KFS-new-en-ar.ashx",
-      "https://creditcardfinder.ae/credit-card/mashreq-platinum-plus-credit-card/"
+      "https://www.mashreq.com/-/jssmedia/pdfs/neo/cards/KFS-TnC/Mashreq-Cards-KFS-new-en-ar.ashx"
     ],
     "first_year_free": null,
     "min_monthly_spend_aed": null,
@@ -4079,7 +4048,7 @@
       "noon",
       "airport_lounge"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "mashreq-cashback-credit-card",
@@ -4089,12 +4058,12 @@
     "network": null,
     "tier": null,
     "min_salary_aed": 5000,
-    "annual_fee_aed": 0,
-    "is_free_for_life": true,
+    "annual_fee_aed": 735,
+    "is_free_for_life": false,
     "annual_fee_waiver_condition": null,
     "monthly_interest_rate_percent": 3.85,
     "fx_fee_percent": 2.89,
-    "welcome_bonus": "AED 500 — Spend AED 5,000 in the first two months after issuance. The offer is for a newly issued primary card, and the bonus is credited by the end of the third month",
+    "welcome_bonus": "AED 2,500 — Spend AED 5,000 in the first two months after issuance. The offer is for a newly issued primary card, and the bonus is credited by the end of the third month",
     "reward_type": [
       "Cashback"
     ],
@@ -4120,8 +4089,7 @@
     },
     "source_urls": [
       "https://kredit.ae/credit-cards/mashreq-cashback-credit-card/details",
-      "https://www.mashreq.com/-/jssmedia/pdfs/neo/cards/KFS-TnC/Mashreq-Cards-KFS-new-en-ar.ashx",
-      "https://creditcardfinder.ae/credit-card/mashreq-cashback-credit-card/"
+      "https://www.mashreq.com/-/jssmedia/pdfs/neo/cards/KFS-TnC/Mashreq-Cards-KFS-new-en-ar.ashx"
     ],
     "first_year_free": true,
     "min_monthly_spend_aed": null,
@@ -4137,7 +4105,7 @@
       "to": "#F59F00",
       "ink": "light"
     },
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "emirates-islamic-etihad-guest-saqer-credit-card",
@@ -4147,7 +4115,7 @@
     "network": null,
     "tier": null,
     "min_salary_aed": 12000,
-    "annual_fee_aed": 944,
+    "annual_fee_aed": 2625,
     "is_free_for_life": false,
     "annual_fee_waiver_condition": null,
     "monthly_interest_rate_percent": 3.69,
@@ -4188,12 +4156,11 @@
     "ecosystem_tags": [
       "etihad_guest",
       "noon",
-      "careem",
       "airport_lounge",
       "valet",
       "golf"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "emirates-islamic-etihad-guest-platinum-credit-card",
@@ -4203,7 +4170,7 @@
     "network": null,
     "tier": "Platinum",
     "min_salary_aed": 5000,
-    "annual_fee_aed": 209,
+    "annual_fee_aed": 2625,
     "is_free_for_life": false,
     "annual_fee_waiver_condition": null,
     "monthly_interest_rate_percent": 3.69,
@@ -4212,7 +4179,11 @@
     "reward_type": [
       "AirMiles"
     ],
-    "key_benefits": [],
+    "key_benefits": [
+      "Travel insurance: Included",
+      "Purchase protection: Included",
+      "Extended warranty: Included"
+    ],
     "lifestyle_perks": {
       "lounge_access": null,
       "cinema_offers": null,
@@ -4240,10 +4211,9 @@
     "apply_url": null,
     "ecosystem_tags": [
       "etihad_guest",
-      "noon",
-      "careem"
+      "noon"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "emirates-islamic-etihad-guest-premium-credit-card",
@@ -4258,7 +4228,7 @@
     "annual_fee_waiver_condition": null,
     "monthly_interest_rate_percent": 3.69,
     "fx_fee_percent": 2.54,
-    "welcome_bonus": "30,000 Etihad Guest Miles",
+    "welcome_bonus": "up to AED 500 on qualifying spend in 60 days",
     "reward_type": [
       "AirMiles"
     ],
@@ -4285,8 +4255,7 @@
     },
     "source_urls": [
       "https://kredit.ae/credit-cards/emirates-islamic-etihad-guest-premium-credit-card/details",
-      "https://www.emiratesislamic.ae/-/media/ei/pdfs/key-information/kfs_cards_ea.pdf",
-      "https://creditcardfinder.ae/credit-card/emirates-islamic-etihad-guest-premium-credit-card/"
+      "https://www.emiratesislamic.ae/-/media/ei/pdfs/key-information/kfs_cards_ea.pdf"
     ],
     "first_year_free": null,
     "min_monthly_spend_aed": null,
@@ -4295,12 +4264,11 @@
     "ecosystem_tags": [
       "etihad_guest",
       "noon",
-      "careem",
       "airport_lounge",
       "valet",
       "golf"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "emirates-islamic-etihad-guest-ameera-credit-card",
@@ -4310,7 +4278,7 @@
     "network": null,
     "tier": null,
     "min_salary_aed": 12000,
-    "annual_fee_aed": 734,
+    "annual_fee_aed": 2625,
     "is_free_for_life": false,
     "annual_fee_waiver_condition": null,
     "monthly_interest_rate_percent": 3.69,
@@ -4356,12 +4324,11 @@
     "ecosystem_tags": [
       "etihad_guest",
       "noon",
-      "careem",
       "airport_lounge",
       "valet",
       "golf"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "emirates-islamic-cashback-credit-card",
@@ -4376,12 +4343,14 @@
     "annual_fee_waiver_condition": null,
     "monthly_interest_rate_percent": 3.69,
     "fx_fee_percent": 2.54,
-    "welcome_bonus": "30,000 Etihad Guest Miles",
+    "welcome_bonus": "up to AED 500 on qualifying spend in 60 days",
     "reward_type": [
-      "Cashback",
-      "AirMiles"
+      "Cashback"
     ],
-    "key_benefits": [],
+    "key_benefits": [
+      "Purchase protection: Included",
+      "Extended warranty: Included"
+    ],
     "lifestyle_perks": {
       "lounge_access": null,
       "cinema_offers": null,
@@ -4408,10 +4377,10 @@
     "early_cancellation_fee_aed": null,
     "apply_url": null,
     "ecosystem_tags": [
-      "noon",
-      "careem"
+      "etihad_guest",
+      "noon"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "emirates-islamic-flex-credit-card",
@@ -4421,12 +4390,12 @@
     "network": null,
     "tier": null,
     "min_salary_aed": 5000,
-    "annual_fee_aed": 0,
-    "is_free_for_life": true,
+    "annual_fee_aed": 368,
+    "is_free_for_life": false,
     "annual_fee_waiver_condition": null,
     "monthly_interest_rate_percent": 3.69,
     "fx_fee_percent": 2.34,
-    "welcome_bonus": "30,000 Etihad Guest Miles",
+    "welcome_bonus": "up to AED 500 on qualifying spend in 60 days",
     "reward_type": [
       "AirMiles"
     ],
@@ -4461,11 +4430,11 @@
     "early_cancellation_fee_aed": null,
     "apply_url": null,
     "ecosystem_tags": [
+      "etihad_guest",
       "noon",
-      "careem",
       "cinema_bogo"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "emirates-islamic-rta-credit-card",
@@ -4475,15 +4444,14 @@
     "network": null,
     "tier": null,
     "min_salary_aed": 5000,
-    "annual_fee_aed": 0,
-    "is_free_for_life": true,
+    "annual_fee_aed": 5775,
+    "is_free_for_life": false,
     "annual_fee_waiver_condition": null,
     "monthly_interest_rate_percent": 3.69,
     "fx_fee_percent": 2.54,
-    "welcome_bonus": "30,000 Etihad Guest Miles",
+    "welcome_bonus": "up to AED 500 on qualifying spend in 60 days",
     "reward_type": [
-      "Cashback",
-      "AirMiles"
+      "Cashback"
     ],
     "key_benefits": [
       "Reel Cinemas Buy 1 Get 1: 2 Buy-One-Get-One movie tickets each month",
@@ -4516,11 +4484,11 @@
     "early_cancellation_fee_aed": null,
     "apply_url": null,
     "ecosystem_tags": [
+      "etihad_guest",
       "noon",
-      "careem",
       "cinema_bogo"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "emirates-islamic-emarati-credit-card",
@@ -4530,12 +4498,12 @@
     "network": "Visa",
     "tier": null,
     "min_salary_aed": 12000,
-    "annual_fee_aed": 0,
-    "is_free_for_life": true,
+    "annual_fee_aed": 630,
+    "is_free_for_life": false,
     "annual_fee_waiver_condition": null,
     "monthly_interest_rate_percent": 3.59,
     "fx_fee_percent": 2.3,
-    "welcome_bonus": "30,000 Etihad Guest Miles — AED 1,000 cashback after AED 15,000 retail spend; New-to-bank applicants sourced 1 September–31 December 2026 and approved by 10 January 2027 earn AED 1,000 cashback after AED 15,000 retail spend within 60 days of card issuance",
+    "welcome_bonus": "up to AED 500 on qualifying spend in 60 days — AED 1,000 cashback after AED 15,000 retail spend; New-to-bank applicants sourced 1 September–31 December 2026 and approved by 10 January 2027 earn AED 1,000 cashback after AED 15,000 retail spend within 60 days of card issuance",
     "reward_type": [
       "Cashback",
       "AirMiles"
@@ -4573,13 +4541,12 @@
     "early_cancellation_fee_aed": null,
     "apply_url": null,
     "ecosystem_tags": [
+      "etihad_guest",
       "noon",
-      "careem",
-      "cinema_bogo",
       "airport_lounge",
       "valet"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "cbd-yes-rewards-credit-card",
@@ -4591,7 +4558,7 @@
     "min_salary_aed": 5000,
     "annual_fee_aed": 209,
     "is_free_for_life": false,
-    "annual_fee_waiver_condition": null,
+    "annual_fee_waiver_condition": "No joining fee",
     "monthly_interest_rate_percent": 3.85,
     "fx_fee_percent": 3.5,
     "welcome_bonus": "AED 200 — Offer valid for new cardholders on meeting minimum spend of 1 AED within 90 days of the card issuance",
@@ -4631,7 +4598,7 @@
       "noon",
       "airport_lounge"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "hsbc-cash-plus-credit-card",
@@ -4641,12 +4608,12 @@
     "network": null,
     "tier": null,
     "min_salary_aed": 30000,
-    "annual_fee_aed": 1050,
+    "annual_fee_aed": 383,
     "is_free_for_life": false,
-    "annual_fee_waiver_condition": "No Annual Fee for Your First Year",
+    "annual_fee_waiver_condition": "No joining fee",
     "monthly_interest_rate_percent": null,
     "fx_fee_percent": 2.1,
-    "welcome_bonus": "Fee waiver — No Annual Fee for Your First Year; HSBC waives the AED 1,050 annual fee for your first year with the Cash+ card. From year two, it's waived again whenever your card spend reaches AED 24,000 or more that year",
+    "welcome_bonus": "AED 1,000 Amazon gift card plus AED 500 — An AED 1,000 gift card after AED 15,000 spend in 60 days, plus AED 500 for a first mobile-wallet payment; New primary cardholders earn an AED 1,000 Amazon gift card after AED 15,000 spend in the first 60 days, plus an AED 500 gift card for a mobile-wallet payment in that period. Apply 9 November to 31 December 2026; approval by 31 January 2027; No joining fee. From year two, the AED 1,050 annual fee is waived when card spend reaches AED 24,000 or more that year",
     "reward_type": [
       "Cashback"
     ],
@@ -4688,7 +4655,7 @@
       "cinema_bogo",
       "airport_lounge"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "hsbc-live-plus-credit-card",
@@ -4698,14 +4665,15 @@
     "network": null,
     "tier": null,
     "min_salary_aed": 10000,
-    "annual_fee_aed": 314,
+    "annual_fee_aed": 383,
     "is_free_for_life": false,
-    "annual_fee_waiver_condition": null,
+    "annual_fee_waiver_condition": "No joining fee",
     "monthly_interest_rate_percent": null,
     "fx_fee_percent": 2.1,
-    "welcome_bonus": "Up to AED 800 welcome cashback — Earn AED 600 after AED 6,000 spend in 60 days, plus two AED 100 activation bonuses; New primary cardholders (no HSBC primary card in the prior 6 months) earn AED 600 after AED 6,000 spend in 60 days, plus AED 100 for a first mobile-wallet payment and AED 100 for a first supplementary card. Apply by 31 Dec 2026",
+    "welcome_bonus": "Up to AED 1,500 Amazon gift card — An AED 1,000 gift card after AED 15,000 spend in 60 days, plus AED 500 for a first mobile-wallet payment; New primary cardholders earn an AED 1,000 Amazon gift card after AED 15,000 spend in the first 60 days, plus an AED 500 gift card for a mobile-wallet payment in that period. Apply 9 November to 31 December 2026; approval by 31 January 2027",
     "reward_type": [
-      "Cashback"
+      "Cashback",
+      "AirMiles"
     ],
     "key_benefits": [
       "Airport lounge access: 12 visits per year to 1,200+ lounges.",
@@ -4745,7 +4713,7 @@
       "cinema_bogo",
       "airport_lounge"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "rakbank-rakislamic-world-credit-card",
@@ -4756,11 +4724,11 @@
     "tier": "World",
     "min_salary_aed": 20000,
     "annual_fee_aed": 0,
-    "is_free_for_life": true,
+    "is_free_for_life": false,
     "annual_fee_waiver_condition": null,
     "monthly_interest_rate_percent": 3.65,
     "fx_fee_percent": null,
-    "welcome_bonus": null,
+    "welcome_bonus": "AED 750 Welcome Bonus — on AED 10,000 minimum spend; Apply in the Rakbank app by 31 December 2026 as a new customer or one with no Rakbank Islamic product and spend AED 10,000 within 60 days for AED 750, paid after the promotion ends. Self-employed customers and staff are excluded",
     "reward_type": [
       "Points"
     ],
@@ -4799,22 +4767,22 @@
       "careem",
       "airport_lounge"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "enbd-go4it-gold-credit-card",
     "card_name": "ENBD Go4it Gold Credit Card",
     "bank_name": "ENBD",
     "is_islamic": false,
-    "network": null,
+    "network": "Visa",
     "tier": "Classic",
     "min_salary_aed": 5000,
-    "annual_fee_aed": 104,
+    "annual_fee_aed": 1575,
     "is_free_for_life": false,
     "annual_fee_waiver_condition": null,
     "monthly_interest_rate_percent": 3.69,
     "fx_fee_percent": 1.99,
-    "welcome_bonus": "Up to 25,000 UPoints",
+    "welcome_bonus": "Up to 150,000 Points",
     "reward_type": [
       "Points"
     ],
@@ -4849,22 +4817,22 @@
     "early_cancellation_fee_aed": null,
     "apply_url": null,
     "ecosystem_tags": [],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "enbd-lulu-247-platinum-credit-card",
     "card_name": "ENBD Lulu 247 Platinum Credit Card",
     "bank_name": "ENBD",
     "is_islamic": false,
-    "network": null,
+    "network": "Visa",
     "tier": "Platinum",
     "min_salary_aed": 12000,
-    "annual_fee_aed": 262,
+    "annual_fee_aed": 1575,
     "is_free_for_life": false,
     "annual_fee_waiver_condition": null,
     "monthly_interest_rate_percent": 3.69,
     "fx_fee_percent": 1.99,
-    "welcome_bonus": "500 LuLu Points welcome bonus — Earn up to 500 LuLu Points, subject to spend and joining conditions; Earn 250 points after paying the joining fee and making a first transaction, then 250 more after spending AED 8,000 in the first two billing statements",
+    "welcome_bonus": "Up to 150,000 Points — Earn up to 500 LuLu Points, subject to spend and joining conditions; Earn 250 points after paying the joining fee and making a first transaction, then 250 more after spending AED 8,000 in the first two billing statements",
     "reward_type": [
       "Points",
       "Retail_Cobrand"
@@ -4901,7 +4869,7 @@
     "ecosystem_tags": [
       "airport_lounge"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "citi-prestige-credit-card",
@@ -4918,7 +4886,6 @@
     "fx_fee_percent": 2.99,
     "welcome_bonus": "Benefit available as per bank terms and conditions.",
     "reward_type": [
-      "Cashback",
       "AirMiles"
     ],
     "key_benefits": [
@@ -4944,8 +4911,7 @@
       "other_percent": null
     },
     "source_urls": [
-      "https://kredit.ae/credit-cards/citi-prestige-credit-card/details",
-      "https://creditcardfinder.ae/credit-card/citi-prestige-credit-card/"
+      "https://kredit.ae/credit-cards/citi-prestige-credit-card/details"
     ],
     "first_year_free": null,
     "min_monthly_spend_aed": null,
@@ -4958,7 +4924,7 @@
       "valet",
       "golf"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "citi-premier-credit-card",
@@ -4975,7 +4941,6 @@
     "fx_fee_percent": 2.99,
     "welcome_bonus": "AED 750 Welcome Bonus — Direct Citi applicants may get AED 750 after spending AED 10,000 within 60 days; affiliate applications do not qualify; New Citi customers applying directly on citibank.ae earn an AED 750 statement credit after AED 10,000 spend within 60 days of card issuance. Third-party or affiliate applications do not qualify",
     "reward_type": [
-      "Cashback",
       "AirMiles"
     ],
     "key_benefits": [
@@ -5004,8 +4969,7 @@
     },
     "source_urls": [
       "https://kredit.ae/credit-cards/citi-premier-credit-card/details",
-      "https://www.citibank.ae/content/dam/cgcpc/ae/prelogin/www-citibank-ae/doc/en/pdf/credit-cards/kfs-cards.pdf",
-      "https://creditcardfinder.ae/credit-card/citi-premier-credit-card/"
+      "https://www.citibank.ae/content/dam/cgcpc/ae/prelogin/www-citibank-ae/doc/en/pdf/credit-cards/kfs-cards.pdf"
     ],
     "first_year_free": null,
     "min_monthly_spend_aed": null,
@@ -5018,7 +4982,7 @@
       "airport_lounge",
       "golf"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "citi-rewards-credit-card",
@@ -5028,14 +4992,13 @@
     "network": null,
     "tier": null,
     "min_salary_aed": 8000,
-    "annual_fee_aed": 315,
+    "annual_fee_aed": 3150,
     "is_free_for_life": false,
-    "annual_fee_waiver_condition": null,
+    "annual_fee_waiver_condition": "No joining fee",
     "monthly_interest_rate_percent": 3.69,
     "fx_fee_percent": 2.99,
-    "welcome_bonus": "AED 300 Statement Credit — Direct Citi applicants may get AED 300 after spending AED 6,000 within 60 days; affiliate applications do not qualify; Available to new Citi credit card customers who apply directly through citibank.ae. Spend AED 6,000 within 60 days of card approval to receive a AED 300 statement credit",
+    "welcome_bonus": "AED 300 Statement Credit — Direct Citi applicants may get AED 300 after spending AED 6,000 within 60 days; affiliate applications do not qualify; Available to new Citi credit card customers who apply directly through citibank.ae. Spend AED 6,000 within 60 days of card approval to receive a AED 300 statement credit; No joining fee. From year two, the AED 315 annual fee is waived when annual spend reaches AED 9,000",
     "reward_type": [
-      "Cashback",
       "AirMiles"
     ],
     "key_benefits": [
@@ -5064,8 +5027,7 @@
     },
     "source_urls": [
       "https://kredit.ae/credit-cards/citi-rewards-credit-card/details",
-      "https://www.citibank.ae/content/dam/cgcpc/ae/prelogin/www-citibank-ae/doc/en/pdf/credit-cards/kfs-cards.pdf",
-      "https://creditcardfinder.ae/credit-card/citi-rewards-credit-card/"
+      "https://www.citibank.ae/content/dam/cgcpc/ae/prelogin/www-citibank-ae/doc/en/pdf/credit-cards/kfs-cards.pdf"
     ],
     "first_year_free": null,
     "min_monthly_spend_aed": null,
@@ -5077,7 +5039,7 @@
       "careem",
       "airport_lounge"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "citi-cashback-credit-card",
@@ -5087,12 +5049,12 @@
     "network": null,
     "tier": null,
     "min_salary_aed": 8000,
-    "annual_fee_aed": 315,
+    "annual_fee_aed": 3150,
     "is_free_for_life": false,
-    "annual_fee_waiver_condition": "Waived Annual Fee",
+    "annual_fee_waiver_condition": "No joining fee",
     "monthly_interest_rate_percent": 3.69,
     "fx_fee_percent": 2.99,
-    "welcome_bonus": "AED 300 Direct Citi Welcome Credit — For direct Citi applicants after AED 6,000 spend in 60 days; affiliate applications do not qualify; New Citi credit card customers who apply directly on Citi's website and spend AED 6,000 within 60 days can receive AED 300. Applications through third-party or affiliate links are excluded; for the first year",
+    "welcome_bonus": "AED 300 Direct Citi Welcome Credit — For direct Citi applicants after AED 6,000 spend in 60 days; affiliate applications do not qualify; New Citi credit card customers who apply directly on Citi's website and spend AED 6,000 within 60 days can receive AED 300. Applications through third-party or affiliate links are excluded",
     "reward_type": [
       "Cashback"
     ],
@@ -5130,7 +5092,7 @@
       "careem",
       "airport_lounge"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "adcb-lulu-platinum-credit-card",
@@ -5140,8 +5102,8 @@
     "network": "Mastercard",
     "tier": "Platinum",
     "min_salary_aed": 8000,
-    "annual_fee_aed": 0,
-    "is_free_for_life": true,
+    "annual_fee_aed": 262,
+    "is_free_for_life": false,
     "annual_fee_waiver_condition": null,
     "monthly_interest_rate_percent": 3.69,
     "fx_fee_percent": 2.99,
@@ -5173,8 +5135,7 @@
     },
     "source_urls": [
       "https://kredit.ae/credit-cards/adcb-lulu-platinum-credit-card/details",
-      "https://www.adcb.com/en/multimedia/kfs/credit-cards-kfs.pdf",
-      "https://creditcardfinder.ae/credit-card/adcb-lulu-platinum-credit-card/"
+      "https://www.adcb.com/en/multimedia/kfs/credit-cards-kfs.pdf"
     ],
     "first_year_free": true,
     "min_monthly_spend_aed": null,
@@ -5185,7 +5146,7 @@
       "cinema_bogo",
       "airport_lounge"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "fab-elite-credit-card",
@@ -5195,11 +5156,11 @@
     "network": null,
     "tier": null,
     "min_salary_aed": 40000,
-    "annual_fee_aed": 1260,
+    "annual_fee_aed": 1575,
     "is_free_for_life": false,
     "annual_fee_waiver_condition": null,
     "monthly_interest_rate_percent": null,
-    "fx_fee_percent": 2.61,
+    "fx_fee_percent": 2.74,
     "welcome_bonus": null,
     "reward_type": [
       "Points"
@@ -5243,7 +5204,7 @@
       "valet",
       "golf"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "fab-rewards-indulge-credit-card",
@@ -5253,11 +5214,11 @@
     "network": null,
     "tier": null,
     "min_salary_aed": 5000,
-    "annual_fee_aed": 0,
-    "is_free_for_life": true,
+    "annual_fee_aed": 1575,
+    "is_free_for_life": false,
     "annual_fee_waiver_condition": null,
     "monthly_interest_rate_percent": 3.99,
-    "fx_fee_percent": 2.61,
+    "fx_fee_percent": 2.74,
     "welcome_bonus": null,
     "reward_type": [
       "Points"
@@ -5286,8 +5247,7 @@
       "other_percent": null
     },
     "source_urls": [
-      "https://kredit.ae/credit-cards/fab-rewards-indulge-credit-card/details",
-      "https://creditcardfinder.ae/credit-card/fab-rewards-indulge-credit-card/"
+      "https://kredit.ae/credit-cards/fab-rewards-indulge-credit-card/details"
     ],
     "first_year_free": true,
     "min_monthly_spend_aed": null,
@@ -5295,10 +5255,9 @@
     "apply_url": null,
     "ecosystem_tags": [
       "noon",
-      "careem",
       "airport_lounge"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "rakbank-elevate-credit-card",
@@ -5313,7 +5272,7 @@
     "annual_fee_waiver_condition": "First 3 months of Privilege free",
     "monthly_interest_rate_percent": null,
     "fx_fee_percent": null,
-    "welcome_bonus": "125,000 RAKrewards Welcome Bonus — Apply through the Rakbank app 31 Aug-15 Nov 2026 without holding a Rakbank card, then spend AED 20,000 within 60 days; Apply for and be issued the card via the Rakbank digital app, 31 Aug-15 Nov 2026 (new to Rakbank credit cards), then spend AED 20,000 within 60 days of issuance for 125,000 RAKrewards, credited within 90 days after the promo ends",
+    "welcome_bonus": "Fee waiver",
     "reward_type": [
       "Points"
     ],
@@ -5354,7 +5313,7 @@
       "careem",
       "airport_lounge"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "enbd-darna-visa-infinite-credit-card",
@@ -5364,7 +5323,7 @@
     "network": "Visa",
     "tier": "Infinite",
     "min_salary_aed": 30000,
-    "annual_fee_aed": 1575,
+    "annual_fee_aed": 315,
     "is_free_for_life": false,
     "annual_fee_waiver_condition": null,
     "monthly_interest_rate_percent": 3.25,
@@ -5402,8 +5361,7 @@
     },
     "source_urls": [
       "https://kredit.ae/credit-cards/enbd-darna-visa-infinite-credit-card/details",
-      "https://cdn.emiratesnbd.com/enbd/files/pdf/kfs_credit_cards_horizontal_em_new.pdf",
-      "https://creditcardfinder.ae/credit-card/emirates-nbd-darna-visa-infinite-credit-card/"
+      "https://cdn.emiratesnbd.com/enbd/files/pdf/kfs_credit_cards_horizontal_em_new.pdf"
     ],
     "first_year_free": null,
     "min_monthly_spend_aed": null,
@@ -5415,7 +5373,7 @@
       "valet",
       "golf"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "enbd-darna-select-visa-credit-card",
@@ -5425,8 +5383,8 @@
     "network": "Visa",
     "tier": null,
     "min_salary_aed": 5000,
-    "annual_fee_aed": 0,
-    "is_free_for_life": true,
+    "annual_fee_aed": 315,
+    "is_free_for_life": false,
     "annual_fee_waiver_condition": null,
     "monthly_interest_rate_percent": 3.69,
     "fx_fee_percent": 1.99,
@@ -5461,8 +5419,7 @@
     },
     "source_urls": [
       "https://kredit.ae/credit-cards/enbd-darna-select-visa-credit-card/details",
-      "https://cdn.emiratesnbd.com/enbd/files/pdf/kfs_credit_cards_horizontal_em_new.pdf",
-      "https://creditcardfinder.ae/credit-card/emirates-nbd-darna-select-visa-credit-card/"
+      "https://cdn.emiratesnbd.com/enbd/files/pdf/kfs_credit_cards_horizontal_em_new.pdf"
     ],
     "first_year_free": true,
     "min_monthly_spend_aed": null,
@@ -5471,7 +5428,7 @@
     "ecosystem_tags": [
       "aldar_darna"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "enbd-share-platinum-credit-card",
@@ -5481,8 +5438,8 @@
     "network": "Visa",
     "tier": "Platinum",
     "min_salary_aed": 5000,
-    "annual_fee_aed": 0,
-    "is_free_for_life": true,
+    "annual_fee_aed": 1575,
+    "is_free_for_life": false,
     "annual_fee_waiver_condition": null,
     "monthly_interest_rate_percent": 3.69,
     "fx_fee_percent": 1.99,
@@ -5515,8 +5472,7 @@
     },
     "source_urls": [
       "https://kredit.ae/credit-cards/enbd-share-platinum-credit-card/details",
-      "https://www.emiratesnbd.com/en/KFS/credit-card",
-      "https://creditcardfinder.ae/credit-card/emirates-nbd-share-visa-platinum-credit-card/"
+      "https://www.emiratesnbd.com/en/KFS/credit-card"
     ],
     "first_year_free": true,
     "min_monthly_spend_aed": null,
@@ -5525,7 +5481,7 @@
     "ecosystem_tags": [
       "maf_share"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "enbd-voyager-world-elite-credit-card",
@@ -5537,12 +5493,13 @@
     "min_salary_aed": 25000,
     "annual_fee_aed": 1575,
     "is_free_for_life": false,
-    "annual_fee_waiver_condition": null,
+    "annual_fee_waiver_condition": "No joining fee",
     "monthly_interest_rate_percent": 3.25,
     "fx_fee_percent": 1.99,
-    "welcome_bonus": "150,000 Voyager Miles — Earn 150,000 Voyager Miles after AED 70,000 spend; Spend AED 70,000 within 3 months of issuance to earn the welcome offer. Offered in the first year only",
+    "welcome_bonus": "Up to 150,000 Points — Earn 150,000 Voyager Miles after AED 70,000 spend; Spend AED 70,000 within 3 months of issuance to earn the welcome offer. Offered in the first year only",
     "reward_type": [
-      "AirMiles"
+      "AirMiles",
+      "Points"
     ],
     "key_benefits": [
       "Airport lounge access: 14 visits a year for you and one guest via Mastercard Travel Pass.",
@@ -5572,8 +5529,7 @@
     },
     "source_urls": [
       "https://kredit.ae/credit-cards/enbd-voyager-world-elite-credit-card/details",
-      "https://cdn.emiratesnbd.com/enbd/files/pdf/kfs_credit_cards_horizontal_em_new.pdf",
-      "https://creditcardfinder.ae/credit-card/emirates-nbd-voyager-world-elite-credit-card/"
+      "https://cdn.emiratesnbd.com/enbd/files/pdf/kfs_credit_cards_horizontal_em_new.pdf"
     ],
     "first_year_free": null,
     "min_monthly_spend_aed": null,
@@ -5584,7 +5540,7 @@
       "valet",
       "golf"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "adcb-essential-cashback-credit-card",
@@ -5594,8 +5550,8 @@
     "network": null,
     "tier": null,
     "min_salary_aed": 5000,
-    "annual_fee_aed": 0,
-    "is_free_for_life": true,
+    "annual_fee_aed": 383,
+    "is_free_for_life": false,
     "annual_fee_waiver_condition": null,
     "monthly_interest_rate_percent": 3.69,
     "fx_fee_percent": 2.99,
@@ -5627,8 +5583,7 @@
     },
     "source_urls": [
       "https://kredit.ae/credit-cards/adcb-essential-cashback-credit-card/details",
-      "https://www.adcb.com/en/multimedia/kfs/credit-cards-kfs.pdf",
-      "https://creditcardfinder.ae/credit-card/adcb-essential-cashback-credit-card/"
+      "https://www.adcb.com/en/multimedia/kfs/credit-cards-kfs.pdf"
     ],
     "first_year_free": true,
     "min_monthly_spend_aed": 5000,
@@ -5636,10 +5591,9 @@
     "apply_url": null,
     "ecosystem_tags": [
       "noon",
-      "cinema_bogo",
       "airport_lounge"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "adib-cashback-covered-credit-card",
@@ -5690,7 +5644,7 @@
     "ecosystem_tags": [
       "noon"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "adib-marriott-bonvoy-visa-signature-card",
@@ -5700,7 +5654,7 @@
     "network": "Visa",
     "tier": "Signature",
     "min_salary_aed": 5000,
-    "annual_fee_aed": 524,
+    "annual_fee_aed": 2625,
     "is_free_for_life": false,
     "annual_fee_waiver_condition": null,
     "monthly_interest_rate_percent": 3.75,
@@ -5747,7 +5701,7 @@
       "airport_lounge",
       "valet"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "adib-marriott-bonvoy-visa-infinite-card",
@@ -5757,12 +5711,12 @@
     "network": "Visa",
     "tier": "Infinite",
     "min_salary_aed": 5000,
-    "annual_fee_aed": 2625,
+    "annual_fee_aed": 524,
     "is_free_for_life": false,
     "annual_fee_waiver_condition": null,
     "monthly_interest_rate_percent": 3.75,
     "fx_fee_percent": 2.415,
-    "welcome_bonus": "50,000 Marriott Bonvoy points — 100,000 on card issuance, plus 50,000 after USD 15,000 spend in 90 days; 100,000 points are credited on card issuance. A further 50,000 follow once qualifying spend reaches USD 15,000 within 90 days of issuance. Supplementary cardholders and Signature upgraders do not qualify; Applications from 27 August to 30 November 2026, on the same USD 15,000 spend; Applications submitted between 27 August and 30 November 2026, with the card issued by 15 December 2026, earn a further 50,000 points on the same USD 15,000 spend condition — taking the welcome bonus to 200,000",
+    "welcome_bonus": "50,000 Marriott Bonvoy points — 100,000 on card issuance, plus up to 100,000 after USD 15,000 spend in 90 days; 100,000 points on card issuance, plus 100,000 once spend reaches USD 15,000 within 90 days, for applications from 27 August 2026 to 31 January 2027 with the card issued by 15 February 2027; the spend bonus is halved from 1 February 2027",
     "reward_type": [
       "Points",
       "Retail_Cobrand"
@@ -5804,7 +5758,7 @@
       "airport_lounge",
       "valet"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "adib-share-infinite-credit-card",
@@ -5860,7 +5814,7 @@
       "noon",
       "valet"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "emirates-islamic-amazon-world-credit-card",
@@ -5870,14 +5824,13 @@
     "network": "Mastercard",
     "tier": "World",
     "min_salary_aed": 15000,
-    "annual_fee_aed": 0,
-    "is_free_for_life": true,
+    "annual_fee_aed": 5775,
+    "is_free_for_life": false,
     "annual_fee_waiver_condition": null,
     "monthly_interest_rate_percent": 3.69,
     "fx_fee_percent": 2.34,
-    "welcome_bonus": "30,000 Etihad Guest Miles — For cards issued 1 November–31 December 2026: AED 250 after AED 10,000 retail spend and AED 250 after AED 2,500 non-AED retail spend, both within 60 days. Non-Prime: AED 100 at each threshold. Prime status is checked on day 60",
+    "welcome_bonus": "up to AED 500 on spend in 60 days — For cards issued 1 November–31 December 2026: AED 250 after AED 10,000 retail spend and AED 250 after AED 2,500 non-AED retail spend, both within 60 days. Non-Prime: AED 100 at each threshold. Prime status is checked on day 60",
     "reward_type": [
-      "AirMiles",
       "Points",
       "Retail_Cobrand"
     ],
@@ -5914,13 +5867,13 @@
     "early_cancellation_fee_aed": null,
     "apply_url": null,
     "ecosystem_tags": [
+      "etihad_guest",
       "noon",
-      "careem",
       "airport_lounge",
       "valet",
       "golf"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "emirates-islamic-amazon-platinum-credit-card",
@@ -5930,12 +5883,12 @@
     "network": null,
     "tier": "Platinum",
     "min_salary_aed": 5000,
-    "annual_fee_aed": 0,
-    "is_free_for_life": true,
+    "annual_fee_aed": 5775,
+    "is_free_for_life": false,
     "annual_fee_waiver_condition": null,
     "monthly_interest_rate_percent": 3.69,
     "fx_fee_percent": 2.34,
-    "welcome_bonus": "up to AED 500 on qualifying spend in 60 days — Prime members earn AED 250 on retail spend plus AED 250 on international spend within the first 60 days of card issuance; non-Prime members earn AED 100 on each. Valid for cards issued until 31 December 2026",
+    "welcome_bonus": "up to AED 500 on qualifying spend in 60 days — For cards issued 1 November–31 December 2026: Prime members earn AED 250 after AED 10,000 retail spend plus AED 250 on non-AED retail spend within 60 days; non-Prime members earn AED 100 on each. Prime status is checked on day 60",
     "reward_type": [
       "Points",
       "Retail_Cobrand"
@@ -5973,12 +5926,11 @@
     "early_cancellation_fee_aed": null,
     "apply_url": null,
     "ecosystem_tags": [
+      "etihad_guest",
       "noon",
-      "talabat",
-      "careem",
       "airport_lounge"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "fab-adnoc-rewards-credit-card",
@@ -5995,11 +5947,11 @@
     "fx_fee_percent": null,
     "welcome_bonus": "AED 300 Welcome Bonus — For cards issued from 18 December 2025 to 17 December 2026, the AED 300 bonus is credited after the annual membership fee is paid and the second statement is issued. FAB and ADNOC staff are ineligible. No minimum spend is specified",
     "reward_type": [
+      "Cashback",
       "Points",
       "Retail_Cobrand"
     ],
     "key_benefits": [
-      "ADNOC Rewards Gold Membership: Promotional Gold-tier enrollment for eligible cardholders through 17 December 2026.",
       "Global Airport Lounge Access: Get free airport lounge access in over 1,300 airport lounges in 135 countries.",
       "Get two cinema tickets every month for AED 20 each at Reel, Cine Royal or Star Cinemas after AED 3,000 monthly spend."
     ],
@@ -6029,11 +5981,10 @@
     "apply_url": null,
     "ecosystem_tags": [
       "noon",
-      "careem",
       "adnoc",
       "airport_lounge"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "fab-cashback-credit-card",
@@ -6047,8 +5998,8 @@
     "is_free_for_life": false,
     "annual_fee_waiver_condition": null,
     "monthly_interest_rate_percent": 3.99,
-    "fx_fee_percent": 2.61,
-    "welcome_bonus": null,
+    "fx_fee_percent": 2.74,
+    "welcome_bonus": "AED 1,000 Amazon Gift Card — after AED 10,000 spend within 60 days of card issuance; Apply from 1 November to 31 December 2026 online or in the FAB Mobile App, without a staff referral code, and spend AED 10,000 within 60 days of card issuance. FAB sends the gift card between 1 February and 31 March 2027",
     "reward_type": [
       "Cashback"
     ],
@@ -6075,8 +6026,7 @@
       "other_percent": 1.0
     },
     "source_urls": [
-      "https://kredit.ae/credit-cards/fab-cashback-credit-card/details",
-      "https://creditcardfinder.ae/credit-card/fab-cashback-credit-card/"
+      "https://kredit.ae/credit-cards/fab-cashback-credit-card/details"
     ],
     "first_year_free": null,
     "min_monthly_spend_aed": 150,
@@ -6092,7 +6042,7 @@
       "to": "#2F6FDE",
       "ink": "light"
     },
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "fab-etihad-guest-infinite-credit-card",
@@ -6106,7 +6056,7 @@
     "is_free_for_life": false,
     "annual_fee_waiver_condition": null,
     "monthly_interest_rate_percent": 3.99,
-    "fx_fee_percent": 2.61,
+    "fx_fee_percent": 2.74,
     "welcome_bonus": "Up to 55,000 Etihad Guest Miles — FAB credits 55,000 joining miles after activation and payment of the first annual fee; no purchase-spend threshold applies",
     "reward_type": [
       "AirMiles"
@@ -6146,7 +6096,7 @@
       "airport_lounge",
       "golf"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "fab-etihad-guest-signature-credit-card",
@@ -6160,7 +6110,7 @@
     "is_free_for_life": false,
     "annual_fee_waiver_condition": null,
     "monthly_interest_rate_percent": 3.99,
-    "fx_fee_percent": 2.61,
+    "fx_fee_percent": 2.74,
     "welcome_bonus": "30,000 Etihad Guest Miles — FAB credits 35,000 joining miles after card activation and payment of the first annual fee; no retail-spend threshold applies",
     "reward_type": [
       "AirMiles"
@@ -6200,7 +6150,7 @@
       "airport_lounge",
       "golf"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "fab-rewards-active-credit-card",
@@ -6222,7 +6172,7 @@
     ],
     "key_benefits": [
       "Wearable Fitness Payment Ring: One complimentary payment ring per primary cardholder.",
-      "ADV+ Gym Membership: Access 25+ gyms and fitness classes for 12 months.",
+      "ADV+ Gym Membership: Access 15+ gyms and fitness classes for 12 months.",
       "Sun & Sand Sports Discounts: Up to 20% off online purchases (max AED 100 discount).",
       "Airport Lounge Access: 4 complimentary visits per year to 25+ lounges.",
       "Credit Shield and Purchase Protection: Optional balance protection and buyer's protection coverage."
@@ -6253,10 +6203,9 @@
     "apply_url": null,
     "ecosystem_tags": [
       "noon",
-      "careem",
       "airport_lounge"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "emirates-islamic-flex-elite-credit-card",
@@ -6266,12 +6215,12 @@
     "network": "Visa",
     "tier": null,
     "min_salary_aed": 15000,
-    "annual_fee_aed": 735,
+    "annual_fee_aed": 1575,
     "is_free_for_life": false,
     "annual_fee_waiver_condition": null,
     "monthly_interest_rate_percent": 3.69,
     "fx_fee_percent": 2.54,
-    "welcome_bonus": "30,000 Etihad Guest Miles",
+    "welcome_bonus": "up to AED 500 on qualifying spend in 60 days",
     "reward_type": [
       "AirMiles"
     ],
@@ -6308,13 +6257,13 @@
     "early_cancellation_fee_aed": null,
     "apply_url": null,
     "ecosystem_tags": [
+      "etihad_guest",
       "noon",
-      "careem",
       "airport_lounge",
       "valet",
       "golf"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "adib-share-platinum-credit-card",
@@ -6368,7 +6317,7 @@
       "noon",
       "valet"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "emirates-islamic-cashback-plus-credit-card",
@@ -6383,10 +6332,9 @@
     "annual_fee_waiver_condition": null,
     "monthly_interest_rate_percent": 3.69,
     "fx_fee_percent": 2.54,
-    "welcome_bonus": "30,000 Etihad Guest Miles",
+    "welcome_bonus": "up to AED 500 on qualifying spend in 60 days",
     "reward_type": [
-      "Cashback",
-      "AirMiles"
+      "Cashback"
     ],
     "key_benefits": [
       "Unlimited Airport Lounge Access: Access 1,000+ airport lounges worldwide",
@@ -6419,13 +6367,13 @@
     "early_cancellation_fee_aed": null,
     "apply_url": null,
     "ecosystem_tags": [
+      "etihad_guest",
       "noon",
-      "careem",
       "airport_lounge",
       "valet",
       "golf"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "adcb-shukran-credit-card",
@@ -6435,9 +6383,9 @@
     "network": "Visa",
     "tier": null,
     "min_salary_aed": 5000,
-    "annual_fee_aed": 262,
+    "annual_fee_aed": 368,
     "is_free_for_life": false,
-    "annual_fee_waiver_condition": null,
+    "annual_fee_waiver_condition": "No joining fee",
     "monthly_interest_rate_percent": 3.69,
     "fx_fee_percent": 2.99,
     "welcome_bonus": "AED 1,200 Expedia.ae Voucher — AED 1,200 for UAE Nationals, AED 1,000 for residents, after AED 8,000 spend; Earn up to AED 1,200 in Shukrans (AED 1,200 for UAE Nationals, AED 1,000 for residents, AED 200 for existing cardholders) when you spend AED 8,000 within 60 days of card issuance",
@@ -6445,8 +6393,8 @@
       "Points"
     ],
     "key_benefits": [
-      "Reel Cinemas offer: Buy 1 get 1 free, up to 2 tickets a month, plus 20% off F&B.",
-      "Fast-track Shukran Platinum: Instant Shukran Platinum tier membership."
+      "Fast-track Shukran Platinum: Instant Shukran Platinum tier membership.",
+      "Reel Cinemas offer: Buy 1 get 1 free, up to 2 tickets a month, plus 20% off F&B."
     ],
     "lifestyle_perks": {
       "lounge_access": null,
@@ -6467,8 +6415,7 @@
     },
     "source_urls": [
       "https://kredit.ae/credit-cards/adcb-shukran-credit-card/details",
-      "https://www.adcb.com/en/multimedia/kfs/credit-cards-kfs.pdf",
-      "https://creditcardfinder.ae/credit-card/adcb-shukran-credit-card/"
+      "https://www.adcb.com/en/multimedia/kfs/credit-cards-kfs.pdf"
     ],
     "first_year_free": true,
     "min_monthly_spend_aed": null,
@@ -6477,7 +6424,7 @@
     "ecosystem_tags": [
       "noon"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "emirates-islamic-skywards-black-credit-card",
@@ -6486,13 +6433,13 @@
     "is_islamic": true,
     "network": "Visa",
     "tier": null,
-    "min_salary_aed": 12000,
-    "annual_fee_aed": 5775,
+    "min_salary_aed": 50000,
+    "annual_fee_aed": 735,
     "is_free_for_life": false,
     "annual_fee_waiver_condition": null,
     "monthly_interest_rate_percent": null,
     "fx_fee_percent": 2.3,
-    "welcome_bonus": "30,000 Etihad Guest Miles",
+    "welcome_bonus": "up to AED 500 on qualifying spend in 60 days",
     "reward_type": [
       "AirMiles"
     ],
@@ -6530,14 +6477,14 @@
     "apply_url": null,
     "ecosystem_tags": [
       "skywards",
+      "etihad_guest",
       "noon",
-      "careem",
       "cinema_bogo",
       "airport_lounge",
       "valet",
       "golf"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "fab-travel-credit-card",
@@ -6592,7 +6539,7 @@
       "careem",
       "airport_lounge"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "enbd-dnata-world-credit-card",
@@ -6602,12 +6549,12 @@
     "network": "Visa",
     "tier": "World",
     "min_salary_aed": 20000,
-    "annual_fee_aed": 1048,
+    "annual_fee_aed": 525,
     "is_free_for_life": false,
     "annual_fee_waiver_condition": null,
     "monthly_interest_rate_percent": 3.25,
     "fx_fee_percent": 1.99,
-    "welcome_bonus": "Up to 2,500 dnata Points — 1,000 points on fee + 1,500 on spend; 1,000 dnata Points on payment of the joining fee, plus 1,500 points after AED 25,000 retail spend within the first three billing statements",
+    "welcome_bonus": "Up to 150,000 Points — 1,000 points on fee + 1,500 on spend; 1,000 dnata Points on payment of the joining fee, plus 1,500 points after AED 25,000 retail spend within the first three billing statements",
     "reward_type": [
       "Points"
     ],
@@ -6648,7 +6595,7 @@
       "valet",
       "golf"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "adcb-traveller-credit-card",
@@ -6658,14 +6605,15 @@
     "network": "Visa",
     "tier": null,
     "min_salary_aed": 20000,
-    "annual_fee_aed": 1575,
+    "annual_fee_aed": 1050,
     "is_free_for_life": false,
     "annual_fee_waiver_condition": null,
     "monthly_interest_rate_percent": 3.69,
     "fx_fee_percent": 0.0,
-    "welcome_bonus": "AED 1,200 Expedia.ae Voucher — Get an AED 2,000 Expedia.ae hotel voucher after paying the annual fee and spending AED 15,000 within 60 days; Issued within 60 days of the fee; valid 6 months. Single use at expedia.ae/adcb on one room's base rate. Not valid at Marriott, Hilton, IHG, Radisson, Wyndham, Four Seasons, Emaar, Rove or Atlantis hotels or other chains on Expedia's exclusion list",
+    "welcome_bonus": "AED 1,200 Expedia.ae Voucher — Get an AED 2,000 Expedia.ae hotel voucher after paying the joining fee and spending AED 15,000 within 60 days; Issued within 60 days of the fee; valid 6 months. Single use at expedia.ae/adcb on one room's base rate. Not valid at Marriott, Hilton, IHG, Radisson, Wyndham, Four Seasons, Emaar, Rove or Atlantis hotels or other chains on Expedia's exclusion list",
     "reward_type": [
-      "Cashback"
+      "Cashback",
+      "AirMiles"
     ],
     "key_benefits": [
       "Complimentary Golf: Free golf year-round at Arabian Ranches Golf Club (Dubai) and Abu Dhabi Golf Club.",
@@ -6693,7 +6641,7 @@
     },
     "source_urls": [
       "https://kredit.ae/credit-cards/adcb-traveller-credit-card/details",
-      "https://creditcardfinder.ae/credit-card/adcb-traveller-credit-card/"
+      "https://www.adcb.com/en/multimedia/kfs/credit-cards-kfs.pdf"
     ],
     "first_year_free": null,
     "min_monthly_spend_aed": 5000,
@@ -6705,7 +6653,7 @@
       "airport_lounge",
       "golf"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "cbd-smiles-visa-signature-credit-card",
@@ -6717,10 +6665,10 @@
     "min_salary_aed": 5000,
     "annual_fee_aed": 525,
     "is_free_for_life": false,
-    "annual_fee_waiver_condition": "Free first year",
+    "annual_fee_waiver_condition": "No joining fee",
     "monthly_interest_rate_percent": 3.85,
     "fx_fee_percent": null,
-    "welcome_bonus": "Fee waiver — Free first year; First-year annual fee is waived. From year two, AED 525/year applies, waived if annual retail spend reaches AED 24,000; New cardholders receive 90 days of Smiles Unlimited. After that, 30-day free renewals require 25,000 points earned on Smiles or Etisalat merchant spends in the previous 60 days; otherwise renewal costs AED 29 a month; The Smiles app issues the Unravel voucher within 30 days of card issuance; it remains valid for 90 days from issuance",
+    "welcome_bonus": "Fee waiver — No joining fee. From year two, AED 525/year applies, waived if annual retail spend reaches AED 24,000; New cardholders receive 90 days of Smiles Unlimited. After that, 30-day free renewals require 25,000 points earned on Smiles or Etisalat merchant spends in the previous 60 days; otherwise renewal costs AED 29 a month; The Smiles app issues the Unravel voucher within 30 days of card issuance; it remains valid for 90 days from issuance",
     "reward_type": [
       "Points"
     ],
@@ -6750,8 +6698,7 @@
     },
     "source_urls": [
       "https://kredit.ae/credit-cards/cbd-smiles-visa-signature-credit-card/details",
-      "https://www.cbd.ae/docs/default-source/document/cards/cbd-kfs-conventional_cbd-smiles-signature-cc.pdf?sfvrsn=11a9066b_4",
-      "https://creditcardfinder.ae/credit-card/cbd-smiles-signature-credit-card/"
+      "https://www.cbd.ae/docs/default-source/document/cards/cbd-kfs-conventional_cbd-smiles-signature-cc.pdf?sfvrsn=11a9066b_4"
     ],
     "first_year_free": true,
     "min_monthly_spend_aed": null,
@@ -6761,7 +6708,7 @@
       "noon",
       "airport_lounge"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
   },
   {
     "id": "adcb-touchpoints-platinum-credit-card",
@@ -6771,9 +6718,9 @@
     "network": "Mastercard",
     "tier": "Platinum",
     "min_salary_aed": 5000,
-    "annual_fee_aed": 630,
+    "annual_fee_aed": 383,
     "is_free_for_life": false,
-    "annual_fee_waiver_condition": null,
+    "annual_fee_waiver_condition": "No joining fee",
     "monthly_interest_rate_percent": 3.69,
     "fx_fee_percent": 2.99,
     "welcome_bonus": "AED 1,200 Expedia.ae Voucher",
@@ -6806,8 +6753,120 @@
     },
     "source_urls": [
       "https://kredit.ae/credit-cards/adcb-touchpoints-platinum-credit-card/details",
-      "https://www.adcb.com/en/multimedia/kfs/credit-cards-kfs.pdf",
-      "https://creditcardfinder.ae/credit-card/adcb-touchpoints-platinum-credit-card/"
+      "https://www.adcb.com/en/multimedia/kfs/credit-cards-kfs.pdf"
+    ],
+    "first_year_free": null,
+    "min_monthly_spend_aed": null,
+    "early_cancellation_fee_aed": null,
+    "apply_url": null,
+    "ecosystem_tags": [
+      "noon",
+      "airport_lounge",
+      "golf"
+    ],
+    "last_verified": "2026-12-20"
+  },
+  {
+    "id": "adib-skywards-infinite-no-gold-credit-card",
+    "card_name": "ADIB Skywards Visa Infinite (no Gold fast track)",
+    "bank_name": "ADIB",
+    "is_islamic": true,
+    "network": "Visa",
+    "tier": "Infinite",
+    "min_salary_aed": 5000,
+    "annual_fee_aed": 2625,
+    "is_free_for_life": false,
+    "annual_fee_waiver_condition": null,
+    "monthly_interest_rate_percent": 3.75,
+    "fx_fee_percent": 2.415,
+    "welcome_bonus": "50,000 Marriott Bonvoy points — Activate and make the first eligible retail purchase within 30 days of issuance. Emirates employees are excluded. One-time offer; cancelled and re-applied cards and card upgrades do not qualify",
+    "reward_type": [
+      "AirMiles",
+      "Points"
+    ],
+    "key_benefits": [
+      "Skywards Miles Redemption: Flights, upgrades, hotels and gift cards.",
+      "Silver Membership: Emirates Skywards Silver for the primary cardholder.",
+      "Unlimited Global Lounge Access: Unlimited visits for you and a guest to 1,200+ lounges.",
+      "Airport Transfers: 4 transfers a year from anywhere in the UAE.",
+      "Emirates Home Check-In: 4 uses a year anywhere in Dubai."
+    ],
+    "lifestyle_perks": {
+      "lounge_access": "Unlimited visits for you and a guest to 1,200+ lounges.",
+      "cinema_offers": null,
+      "golf_access": false,
+      "valet_parking": true,
+      "valet_locations": []
+    },
+    "cashback_rates": {
+      "groceries_percent": null,
+      "fuel_percent": null,
+      "dining_percent": null,
+      "utilities_telecom_percent": null,
+      "education_percent": null,
+      "monthly_cap_aed": null,
+      "international_percent": null,
+      "other_percent": null
+    },
+    "source_urls": [
+      "https://kredit.ae/credit-cards/adib-skywards-infinite-no-gold-credit-card/details",
+      "https://www.adib.ae/-/media/Project/ADIB/ADIBSite/docs/kfs/ADIB-Covered-Cards_KFS.pdf"
+    ],
+    "first_year_free": null,
+    "min_monthly_spend_aed": null,
+    "early_cancellation_fee_aed": null,
+    "apply_url": null,
+    "ecosystem_tags": [
+      "skywards",
+      "noon",
+      "airport_lounge",
+      "valet"
+    ],
+    "last_verified": "2026-12-20"
+  },
+  {
+    "id": "mashreq-24x7-cashback-credit-card",
+    "card_name": "Mashreq 24X7 Cashback Credit Card",
+    "bank_name": "Mashreq",
+    "is_islamic": false,
+    "network": null,
+    "tier": null,
+    "min_salary_aed": 5000,
+    "annual_fee_aed": 383,
+    "is_free_for_life": false,
+    "annual_fee_waiver_condition": null,
+    "monthly_interest_rate_percent": null,
+    "fx_fee_percent": 2.89,
+    "welcome_bonus": "AED 2,500 — Spend AED 5,000 in the first two months after issuance. The bonus is credited by the end of the third month. Anyone who closed a Mashreq credit card in the last six months counts as an existing cardholder",
+    "reward_type": [
+      "Cashback"
+    ],
+    "key_benefits": [
+      "Everyday Cashback (Visa Card-Linked Offers): Up to 20% automated cashback at participating merchants in the UAE and abroad.",
+      "Instant Digital Card: Shop online before the physical card arrives.",
+      "50% off at Cinepolis: 50% off Deluxe-Plus seats, up to 8 tickets a month, until 31 December 2026.",
+      "Easy Plan Instalments: Split purchases into instalments from the Mashreq app."
+    ],
+    "lifestyle_perks": {
+      "lounge_access": null,
+      "cinema_offers": "50% off Deluxe-Plus seats, up to 8 tickets a month, until 31 December 2026.",
+      "golf_access": false,
+      "valet_parking": false,
+      "valet_locations": []
+    },
+    "cashback_rates": {
+      "groceries_percent": 2.0,
+      "fuel_percent": 2.0,
+      "dining_percent": 7.0,
+      "utilities_telecom_percent": 0.15,
+      "education_percent": null,
+      "monthly_cap_aed": null,
+      "international_percent": 4.0,
+      "other_percent": 0.5
+    },
+    "source_urls": [
+      "https://kredit.ae/credit-cards/mashreq-24x7-cashback-credit-card/details",
+      "https://www.mashreq.com/-/jssmedia/pdfs/neo/cards/KFS-TnC/mashreq-cards-consolidated-kfs-en-ar.ashx"
     ],
     "first_year_free": null,
     "min_monthly_spend_aed": null,
@@ -6816,9 +6875,287 @@
     "ecosystem_tags": [
       "noon",
       "talabat",
+      "careem"
+    ],
+    "last_verified": "2026-12-20"
+  },
+  {
+    "id": "fab-z-credit-card",
+    "card_name": "FAB Z Credit Card",
+    "bank_name": "FAB",
+    "is_islamic": false,
+    "network": null,
+    "tier": null,
+    "min_salary_aed": 5000,
+    "annual_fee_aed": 315,
+    "is_free_for_life": false,
+    "annual_fee_waiver_condition": "First Year Free",
+    "monthly_interest_rate_percent": 3.99,
+    "fx_fee_percent": null,
+    "welcome_bonus": "Fee waiver — First Year Free; No annual fee for the first year",
+    "reward_type": [
+      "Points"
+    ],
+    "key_benefits": [
+      "Discounted Cinema Tickets: 2 tickets per month at AED 20 each",
+      "Streaming Cashback: 20% cashback up to AED 50 per month",
+      "Free Careem Plus Membership: 1 year of Careem Plus at no cost",
+      "Free noon One Membership: 1 year of noon One at no cost",
+      "No International Transaction Fee: 0% bank fee on international transactions"
+    ],
+    "lifestyle_perks": {
+      "lounge_access": "Included",
+      "cinema_offers": "2 tickets per month at AED 20 each",
+      "golf_access": false,
+      "valet_parking": false,
+      "valet_locations": []
+    },
+    "cashback_rates": {
+      "groceries_percent": null,
+      "fuel_percent": null,
+      "dining_percent": null,
+      "utilities_telecom_percent": null,
+      "education_percent": null,
+      "monthly_cap_aed": null,
+      "international_percent": null,
+      "other_percent": null
+    },
+    "source_urls": [
+      "https://kredit.ae/credit-cards/fab-z-credit-card/details",
+      "https://www.bankfab.com/-/media/fab-uds/personal/key-facts-statements/credit-cards/fab-consolidated-credit-cards-en.pdf"
+    ],
+    "first_year_free": true,
+    "min_monthly_spend_aed": null,
+    "early_cancellation_fee_aed": null,
+    "apply_url": null,
+    "ecosystem_tags": [
+      "noon",
+      "talabat",
+      "careem",
+      "airport_lounge"
+    ],
+    "last_verified": "2026-12-20"
+  },
+  {
+    "id": "adib-aldar-visa-infinite-credit-card",
+    "card_name": "ADIB Aldar Visa Infinite Credit Card",
+    "bank_name": "ADIB",
+    "is_islamic": true,
+    "network": "Visa",
+    "tier": "Infinite",
+    "min_salary_aed": 5000,
+    "annual_fee_aed": 209,
+    "is_free_for_life": false,
+    "annual_fee_waiver_condition": null,
+    "monthly_interest_rate_percent": 3.75,
+    "fx_fee_percent": 2.415,
+    "welcome_bonus": "4,000 Darna Points — Worth AED 1,000, after activation and a first retail transaction within 30 days; Credited once per cardholder after you activate the card and make a first retail transaction within 30 days of issuance. Cancelling and reapplying, or upgrading from the Platinum card, earns no further sign-up points",
+    "reward_type": [
+      "Points",
+      "Retail_Cobrand"
+    ],
+    "key_benefits": [
+      "Airport Lounge Access: Unlimited visits for you and one guest at 1,000+ lounges worldwide.",
+      "Travel Insurance: Baggage loss up to USD 3,000 and trip cancellation up to USD 7,500.",
+      "Complimentary Golf: 1 round a month with one guest at 2 UAE golf clubs.",
+      "Valet Parking: 4 complimentary sessions a month through Valtrans.",
+      "Roadside Assistance: 3 complimentary call-outs a year within the UAE."
+    ],
+    "lifestyle_perks": {
+      "lounge_access": "Unlimited visits for you and one guest at 1,000+ lounges worldwide.",
+      "cinema_offers": null,
+      "golf_access": true,
+      "valet_parking": true,
+      "valet_locations": []
+    },
+    "cashback_rates": {
+      "groceries_percent": null,
+      "fuel_percent": null,
+      "dining_percent": null,
+      "utilities_telecom_percent": null,
+      "education_percent": null,
+      "monthly_cap_aed": null,
+      "international_percent": null,
+      "other_percent": null
+    },
+    "source_urls": [
+      "https://kredit.ae/credit-cards/adib-aldar-visa-infinite-credit-card/details",
+      "https://www.adib.ae/-/media/project/adib/adibsite/docs/kfs/adib-covered-cards_kfs.pdf"
+    ],
+    "first_year_free": null,
+    "min_monthly_spend_aed": null,
+    "early_cancellation_fee_aed": null,
+    "apply_url": null,
+    "ecosystem_tags": [
+      "aldar_darna",
+      "noon",
       "airport_lounge",
+      "valet",
       "golf"
     ],
-    "last_verified": "2026-11-04"
+    "last_verified": "2026-12-20"
+  },
+  {
+    "id": "adib-aldar-visa-platinum-credit-card",
+    "card_name": "ADIB Aldar Visa Platinum Credit Card",
+    "bank_name": "ADIB",
+    "is_islamic": true,
+    "network": "Visa",
+    "tier": "Platinum",
+    "min_salary_aed": 5000,
+    "annual_fee_aed": 1048,
+    "is_free_for_life": false,
+    "annual_fee_waiver_condition": null,
+    "monthly_interest_rate_percent": 3.75,
+    "fx_fee_percent": 2.415,
+    "welcome_bonus": "20,000 Darna Points — Worth AED 200, after activation and a first retail transaction within 30 days; Credited once per cardholder after you activate the card and make a first retail transaction within 30 days of issuance. Cancelling and reapplying for an ADIB Aldar card earns no further sign-up points",
+    "reward_type": [
+      "Points",
+      "Retail_Cobrand"
+    ],
+    "key_benefits": [
+      "Airport Lounge Access: 4 complimentary visits a year at 1,000+ lounges worldwide.",
+      "Travel Insurance: Baggage loss up to USD 3,000 and trip cancellation up to USD 7,500.",
+      "Valet Parking: 1 complimentary session a month through Valtrans.",
+      "Roadside Assistance: 1 complimentary call-out a year within the UAE.",
+      "Darna Gold Tier: Darna Gold tier within 4 weeks of card activation."
+    ],
+    "lifestyle_perks": {
+      "lounge_access": "4 complimentary visits a year at 1,000+ lounges worldwide.",
+      "cinema_offers": null,
+      "golf_access": false,
+      "valet_parking": true,
+      "valet_locations": []
+    },
+    "cashback_rates": {
+      "groceries_percent": null,
+      "fuel_percent": null,
+      "dining_percent": null,
+      "utilities_telecom_percent": null,
+      "education_percent": null,
+      "monthly_cap_aed": null,
+      "international_percent": null,
+      "other_percent": null
+    },
+    "source_urls": [
+      "https://kredit.ae/credit-cards/adib-aldar-visa-platinum-credit-card/details",
+      "https://www.adib.ae/-/media/project/adib/adibsite/docs/kfs/adib-covered-cards_kfs.pdf"
+    ],
+    "first_year_free": null,
+    "min_monthly_spend_aed": null,
+    "early_cancellation_fee_aed": null,
+    "apply_url": null,
+    "ecosystem_tags": [
+      "aldar_darna",
+      "noon",
+      "airport_lounge",
+      "valet"
+    ],
+    "last_verified": "2026-12-20"
+  },
+  {
+    "id": "adcb-touchpoints-titanium-credit-card",
+    "card_name": "ADCB TouchPoints Titanium Credit Card",
+    "bank_name": "ADCB",
+    "is_islamic": false,
+    "network": "Mastercard",
+    "tier": "Titanium",
+    "min_salary_aed": 5000,
+    "annual_fee_aed": 1575,
+    "is_free_for_life": false,
+    "annual_fee_waiver_condition": null,
+    "monthly_interest_rate_percent": 3.69,
+    "fx_fee_percent": 2.99,
+    "welcome_bonus": "AED 1,200 Expedia.ae Voucher",
+    "reward_type": [
+      "Points"
+    ],
+    "key_benefits": [
+      "VOX Cinemas offer: Buy 1 get 1 free, up to 2 tickets a month.",
+      "talabat discount: 20% off one grocery or food order a month, capped at AED 14.",
+      "School fee payment plan: Convert school fees into a 0% interest payment plan."
+    ],
+    "lifestyle_perks": {
+      "lounge_access": null,
+      "cinema_offers": "Buy 1 get 1 free, up to 2 tickets a month.",
+      "golf_access": false,
+      "valet_parking": false,
+      "valet_locations": []
+    },
+    "cashback_rates": {
+      "groceries_percent": null,
+      "fuel_percent": null,
+      "dining_percent": null,
+      "utilities_telecom_percent": null,
+      "education_percent": null,
+      "monthly_cap_aed": null,
+      "international_percent": null,
+      "other_percent": null
+    },
+    "source_urls": [
+      "https://kredit.ae/credit-cards/adcb-touchpoints-titanium-credit-card/details",
+      "https://www.adcb.com/en/multimedia/kfs/credit-cards-kfs.pdf"
+    ],
+    "first_year_free": null,
+    "min_monthly_spend_aed": null,
+    "early_cancellation_fee_aed": null,
+    "apply_url": null,
+    "ecosystem_tags": [
+      "noon",
+      "talabat"
+    ],
+    "last_verified": "2026-12-20"
+  },
+  {
+    "id": "adcb-touchpoints-gold-credit-card",
+    "card_name": "ADCB TouchPoints Gold Credit Card",
+    "bank_name": "ADCB",
+    "is_islamic": false,
+    "network": "Visa",
+    "tier": "Classic",
+    "min_salary_aed": 5000,
+    "annual_fee_aed": 1575,
+    "is_free_for_life": false,
+    "annual_fee_waiver_condition": null,
+    "monthly_interest_rate_percent": 3.69,
+    "fx_fee_percent": 2.99,
+    "welcome_bonus": "AED 1,200 Expedia.ae Voucher",
+    "reward_type": [
+      "Points"
+    ],
+    "key_benefits": [
+      "VOX Cinemas offer: Buy 1 get 1 free, up to 2 tickets a month.",
+      "Avis car rental discount: Up to 20% off Avis rentals worldwide.",
+      "School fee payment plan: Convert school fees into a 0% interest payment plan."
+    ],
+    "lifestyle_perks": {
+      "lounge_access": null,
+      "cinema_offers": "Buy 1 get 1 free, up to 2 tickets a month.",
+      "golf_access": false,
+      "valet_parking": false,
+      "valet_locations": []
+    },
+    "cashback_rates": {
+      "groceries_percent": null,
+      "fuel_percent": null,
+      "dining_percent": null,
+      "utilities_telecom_percent": null,
+      "education_percent": null,
+      "monthly_cap_aed": null,
+      "international_percent": null,
+      "other_percent": null
+    },
+    "source_urls": [
+      "https://kredit.ae/credit-cards/adcb-touchpoints-gold-credit-card/details",
+      "https://www.adcb.com/en/multimedia/kfs/credit-cards-kfs.pdf"
+    ],
+    "first_year_free": null,
+    "min_monthly_spend_aed": null,
+    "early_cancellation_fee_aed": null,
+    "apply_url": null,
+    "ecosystem_tags": [
+      "noon"
+    ],
+    "last_verified": "2026-12-20"
   }
 ]
